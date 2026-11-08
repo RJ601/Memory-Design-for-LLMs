@@ -1,0 +1,3795 @@
+[
+  {
+    "sample_id": "conv-26",
+    "memory_organization": {
+      "working_evictions": 69,
+      "episodic_evictions": 125,
+      "errors": [
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: these existing attributes were dropped: ['name']",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: these existing attributes were dropped: ['name']",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: the merged result is empty",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: these existing attributes were dropped: ['marital_status']",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: the merged result is empty",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: these existing attributes were dropped: ['marital_status']",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: these existing attributes were dropped: ['marital_status']",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: these existing attributes were dropped: ['marital_status']",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: the merged result is empty",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: these existing attributes were dropped: ['name']",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: the merged result is empty",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: the merged result is empty",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: the merged result is empty",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: the merged result is empty",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: the merged result is empty",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: the merged result is empty",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: the merged result is empty",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: the merged result is empty",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: the merged result is empty",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: the merged result is empty",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: the merged result is empty",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: the merged result is empty",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: these existing attributes were dropped: ['occupation', 'education', 'name', 'hometown', 'marital_status', 'pets']",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: these existing attributes were dropped: ['education', 'name', 'hometown', 'marital_status', 'hobbies', 'pets', 'interests']",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: these existing attributes were dropped: ['occupation', 'education', 'name', 'hometown', 'marital_status', 'hobbies', 'pets', 'interests']",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: these existing attributes were dropped: ['occupation', 'education', 'name', 'hometown', 'marital_status', 'hobbies', 'pets', 'interests_explained']",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: these existing attributes were dropped: ['occupation', 'education', 'name', 'hometown', 'marital_status', 'hobbies', 'pets']",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: these existing attributes were dropped: ['occupation', 'education', 'name', 'hometown', 'marital_status', 'hobbies', 'pets', 'interests']",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: these existing attributes were dropped: ['occupation', 'name', 'hometown', 'marital_status', 'hobbies', 'pets']",
+        "semantic update failed: LLMError: gave up after 3 attempts, last error: invalid reply: these existing attributes were dropped: ['occupation', 'education', 'name', 'hometown', 'marital_status', 'hobbies', 'pets', 'interests', 'interests_explained', 'family']"
+      ],
+      "packets": 215,
+      "seconds": 3882.6087596800003,
+      "tokens": {
+        "calls": 543,
+        "prompt_tokens": 415345,
+        "completion_tokens": 228069,
+        "total_tokens": 643414
+      }
+    },
+    "questions": [
+      {
+        "question": "When did Caroline go to the LGBTQ support group?",
+        "ground_truth": "7 May 2023",
+        "prediction": "May 8, 2023",
+        "category": 2,
+        "evidence": [
+          "D1:3"
+        ],
+        "f1": 0.6666666666666666,
+        "bleu1": 0.6666666666666666,
+        "latency_sec": 1.5018304269997316,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2867,
+          "completion_tokens": 10,
+          "total_tokens": 2877
+        },
+        "estimated_prompt_tokens": 3828,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Melanie paint a sunrise?",
+        "ground_truth": "2022",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D1:12"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4864038280002205,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3013,
+          "completion_tokens": 5,
+          "total_tokens": 3018
+        },
+        "estimated_prompt_tokens": 3956,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What fields would Caroline be likely to pursue in her educaton?",
+        "ground_truth": "Psychology, counseling certification",
+        "prediction": "Counseling and mental health",
+        "category": 3,
+        "evidence": [
+          "D1:9",
+          "D1:11"
+        ],
+        "f1": 0.28571428571428575,
+        "bleu1": 0.25,
+        "latency_sec": 1.5647787950001657,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3077,
+          "completion_tokens": 7,
+          "total_tokens": 3084
+        },
+        "estimated_prompt_tokens": 4156,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What did Caroline research?",
+        "ground_truth": "Adoption agencies",
+        "prediction": "I don't know",
+        "category": 1,
+        "evidence": [
+          "D2:8"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4726404689999981,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3067,
+          "completion_tokens": 5,
+          "total_tokens": 3072
+        },
+        "estimated_prompt_tokens": 4128,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What is Caroline's identity?",
+        "ground_truth": "Transgender woman",
+        "prediction": "Trans woman",
+        "category": 1,
+        "evidence": [
+          "D1:5"
+        ],
+        "f1": 0.5,
+        "bleu1": 0.5,
+        "latency_sec": 1.3395511409999017,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2832,
+          "completion_tokens": 3,
+          "total_tokens": 2835
+        },
+        "estimated_prompt_tokens": 3770,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Melanie run a charity race?",
+        "ground_truth": "The sunday before 25 May 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D2:1"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.5525050149999515,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3261,
+          "completion_tokens": 5,
+          "total_tokens": 3266
+        },
+        "estimated_prompt_tokens": 4208,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When is Melanie planning on going camping?",
+        "ground_truth": "June 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D2:7"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.2807425969995165,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2691,
+          "completion_tokens": 5,
+          "total_tokens": 2696
+        },
+        "estimated_prompt_tokens": 3466,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What is Caroline's relationship status?",
+        "ground_truth": "Single",
+        "prediction": "Married",
+        "category": 1,
+        "evidence": [
+          "D3:13",
+          "D2:14"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3768940509999084,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2902,
+          "completion_tokens": 3,
+          "total_tokens": 2905
+        },
+        "estimated_prompt_tokens": 3843,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Caroline give a speech at a school?",
+        "ground_truth": "The week before 9 June 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D3:1"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.5406163210000159,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3247,
+          "completion_tokens": 5,
+          "total_tokens": 3252
+        },
+        "estimated_prompt_tokens": 4293,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Caroline meet up with her friends, family, and mentors?",
+        "ground_truth": "The week before 9 June 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D3:11"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3723290119996818,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2886,
+          "completion_tokens": 5,
+          "total_tokens": 2891
+        },
+        "estimated_prompt_tokens": 3876,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "How long has Caroline had her current group of friends for?",
+        "ground_truth": "4 years",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D3:13"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3664668319997872,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2700,
+          "completion_tokens": 5,
+          "total_tokens": 2705
+        },
+        "estimated_prompt_tokens": 3584,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Where did Caroline move from 4 years ago?",
+        "ground_truth": "Sweden",
+        "prediction": "I don't know",
+        "category": 1,
+        "evidence": [
+          "D3:13",
+          "D4:3"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.529542618999585,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3096,
+          "completion_tokens": 5,
+          "total_tokens": 3101
+        },
+        "estimated_prompt_tokens": 4106,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "How long ago was Caroline's 18th birthday?",
+        "ground_truth": "10 years ago",
+        "prediction": "10 years",
+        "category": 2,
+        "evidence": [
+          "D4:5"
+        ],
+        "f1": 0.8,
+        "bleu1": 0.6065306597126334,
+        "latency_sec": 1.5478602369994405,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3160,
+          "completion_tokens": 4,
+          "total_tokens": 3164
+        },
+        "estimated_prompt_tokens": 4157,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What career path has Caroline decided to persue?",
+        "ground_truth": "counseling or mental health for Transgender people",
+        "prediction": "Counseling and mental health",
+        "category": 1,
+        "evidence": [
+          "D4:13",
+          "D1:11"
+        ],
+        "f1": 0.5454545454545454,
+        "bleu1": 0.354274914555761,
+        "latency_sec": 1.596844253999734,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3246,
+          "completion_tokens": 7,
+          "total_tokens": 3253
+        },
+        "estimated_prompt_tokens": 4371,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Would Caroline still want to pursue counseling as a career if she hadn't received support growing up?",
+        "ground_truth": "Likely no",
+        "prediction": "I don't know",
+        "category": 3,
+        "evidence": [
+          "D4:15",
+          "D3:5"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.434561781999946,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3016,
+          "completion_tokens": 5,
+          "total_tokens": 3021
+        },
+        "estimated_prompt_tokens": 4172,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What activities does Melanie partake in?",
+        "ground_truth": "pottery, camping, painting, swimming",
+        "prediction": "Pottery, painting, camping.",
+        "category": 1,
+        "evidence": [
+          "D5:4",
+          "D9:1",
+          "D1:12",
+          "D1:18"
+        ],
+        "f1": 0.8571428571428571,
+        "bleu1": 0.7165313105737893,
+        "latency_sec": 1.5115759519994754,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3052,
+          "completion_tokens": 8,
+          "total_tokens": 3060
+        },
+        "estimated_prompt_tokens": 4027,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Melanie sign up for a pottery class?",
+        "ground_truth": "2 July 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D5:4"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3990826070003095,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2925,
+          "completion_tokens": 5,
+          "total_tokens": 2930
+        },
+        "estimated_prompt_tokens": 3865,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When is Caroline going to the transgender conference?",
+        "ground_truth": "July 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D5:13"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.487374902000738,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3049,
+          "completion_tokens": 5,
+          "total_tokens": 3054
+        },
+        "estimated_prompt_tokens": 4085,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Where has Melanie camped?",
+        "ground_truth": "beach, mountains, forest",
+        "prediction": "I don't know",
+        "category": 1,
+        "evidence": [
+          "D6:16",
+          "D4:6",
+          "D8:32"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4686090639997929,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3060,
+          "completion_tokens": 5,
+          "total_tokens": 3065
+        },
+        "estimated_prompt_tokens": 3929,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What do Melanie's kids like?",
+        "ground_truth": "dinosaurs, nature",
+        "prediction": "They like nature.",
+        "category": 1,
+        "evidence": [
+          "D6:6",
+          "D4:8"
+        ],
+        "f1": 0.4,
+        "bleu1": 0.3333333333333333,
+        "latency_sec": 1.3716452690005099,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2897,
+          "completion_tokens": 5,
+          "total_tokens": 2902
+        },
+        "estimated_prompt_tokens": 3799,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Melanie go to the museum?",
+        "ground_truth": "5 July 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D6:4"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3601550370003679,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2659,
+          "completion_tokens": 5,
+          "total_tokens": 2664
+        },
+        "estimated_prompt_tokens": 3460,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Caroline have a picnic?",
+        "ground_truth": "The week before 6 July 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D6:11"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4937838519999787,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3000,
+          "completion_tokens": 5,
+          "total_tokens": 3005
+        },
+        "estimated_prompt_tokens": 3955,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Would Caroline likely have Dr. Seuss books on her bookshelf?",
+        "ground_truth": "Yes, since she collects classic children's books",
+        "prediction": "I don't know",
+        "category": 3,
+        "evidence": [
+          "D6:9"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.65374052199968,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3374,
+          "completion_tokens": 5,
+          "total_tokens": 3379
+        },
+        "estimated_prompt_tokens": 4422,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What books has Melanie read?",
+        "ground_truth": "\"Nothing is Impossible\", \"Charlotte's Web\"",
+        "prediction": "I don't know",
+        "category": 1,
+        "evidence": [
+          "D7:8",
+          "D6:10"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.5613386929999251,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3205,
+          "completion_tokens": 5,
+          "total_tokens": 3210
+        },
+        "estimated_prompt_tokens": 4258,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What does Melanie do to destress?",
+        "ground_truth": "Running, pottery",
+        "prediction": "Running",
+        "category": 1,
+        "evidence": [
+          "D7:22",
+          "D5:4"
+        ],
+        "f1": 0.6666666666666666,
+        "bleu1": 0.36787944117144233,
+        "latency_sec": 1.4503726510001798,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3100,
+          "completion_tokens": 2,
+          "total_tokens": 3102
+        },
+        "estimated_prompt_tokens": 4067,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Caroline go to the LGBTQ conference?",
+        "ground_truth": "10 July 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D7:1"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3259792989993002,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2688,
+          "completion_tokens": 5,
+          "total_tokens": 2693
+        },
+        "estimated_prompt_tokens": 3613,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Melanie read the book \"nothing is impossible\"?",
+        "ground_truth": "2022",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D7:8"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.5283170330003486,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3160,
+          "completion_tokens": 5,
+          "total_tokens": 3165
+        },
+        "estimated_prompt_tokens": 4192,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Would Caroline pursue writing as a career option?",
+        "ground_truth": "LIkely no; though she likes reading, she wants to be a counselor",
+        "prediction": "I don't know",
+        "category": 3,
+        "evidence": [
+          "D7:5",
+          "D7:9"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.5923969049999869,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3305,
+          "completion_tokens": 5,
+          "total_tokens": 3310
+        },
+        "estimated_prompt_tokens": 4427,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Caroline go to the adoption meeting?",
+        "ground_truth": "The friday before 15 July 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D8:9"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4410226840000178,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3018,
+          "completion_tokens": 5,
+          "total_tokens": 3023
+        },
+        "estimated_prompt_tokens": 4034,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Melanie go to the pottery workshop?",
+        "ground_truth": "The Friday before 15 July 2023",
+        "prediction": "A few weeks ago.",
+        "category": 2,
+        "evidence": [
+          "D8:2"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4572401830000672,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2750,
+          "completion_tokens": 6,
+          "total_tokens": 2756
+        },
+        "estimated_prompt_tokens": 3637,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Would Melanie be considered a member of the LGBTQ community?",
+        "ground_truth": "Likely no, she does not refer to herself as part of it",
+        "prediction": "I don't know",
+        "category": 3,
+        "evidence": [],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3484471350002423,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2652,
+          "completion_tokens": 5,
+          "total_tokens": 2657
+        },
+        "estimated_prompt_tokens": 3552,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Melanie go camping in June?",
+        "ground_truth": "The week before 27 June 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D4:8"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3739051329994254,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2791,
+          "completion_tokens": 5,
+          "total_tokens": 2796
+        },
+        "estimated_prompt_tokens": 3580,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What LGBTQ+ events has Caroline participated in?",
+        "ground_truth": "Pride parade, school speech, support group",
+        "prediction": "LGBTQ conference, pride parade, transgender conference",
+        "category": 1,
+        "evidence": [
+          "D5:1",
+          "D8:17",
+          "D3:1",
+          "D1:3"
+        ],
+        "f1": 0.3333333333333333,
+        "bleu1": 0.3333333333333333,
+        "latency_sec": 1.486333060999641,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2712,
+          "completion_tokens": 11,
+          "total_tokens": 2723
+        },
+        "estimated_prompt_tokens": 3681,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Caroline go to a pride parade during the summer?",
+        "ground_truth": "The week before 3 July 2023",
+        "prediction": "A few weeks ago",
+        "category": 2,
+        "evidence": [
+          "D5:1"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.422090283000216,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2949,
+          "completion_tokens": 5,
+          "total_tokens": 2954
+        },
+        "estimated_prompt_tokens": 3893,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What events has Caroline participated in to help children?",
+        "ground_truth": "Mentoring program, school speech",
+        "prediction": "Adoption interviews",
+        "category": 1,
+        "evidence": [
+          "D9:2",
+          "D3:3"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3025807250005528,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2829,
+          "completion_tokens": 4,
+          "total_tokens": 2833
+        },
+        "estimated_prompt_tokens": 3812,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Melanie go camping in July?",
+        "ground_truth": "two weekends before 17 July 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D9:1"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3141867999993337,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2791,
+          "completion_tokens": 5,
+          "total_tokens": 2796
+        },
+        "estimated_prompt_tokens": 3580,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Caroline join a mentorship program?",
+        "ground_truth": "The weekend before 17 July 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D9:2"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.5589541120007198,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3299,
+          "completion_tokens": 5,
+          "total_tokens": 3304
+        },
+        "estimated_prompt_tokens": 4502,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What did Melanie paint recently?",
+        "ground_truth": "sunset",
+        "prediction": "I don't know",
+        "category": 1,
+        "evidence": [
+          "D8:6; D9:17"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3275595209997846,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2789,
+          "completion_tokens": 5,
+          "total_tokens": 2794
+        },
+        "estimated_prompt_tokens": 3699,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What activities has Melanie done with her family?",
+        "ground_truth": "Pottery, painting, camping, museum, swimming, hiking",
+        "prediction": "Visited a meetup. Went camping. Hiked.",
+        "category": 1,
+        "evidence": [
+          "D8:4",
+          "D8:6",
+          "D9:1",
+          "D6:4",
+          "D1:18",
+          "D3:14"
+        ],
+        "f1": 0.1818181818181818,
+        "bleu1": 0.1637461506155964,
+        "latency_sec": 1.4782938600001216,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2911,
+          "completion_tokens": 11,
+          "total_tokens": 2922
+        },
+        "estimated_prompt_tokens": 3824,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "In what ways is Caroline participating in the LGBTQ community?",
+        "ground_truth": "Joining activist group, going to pride parades, participating in an art show, mentoring program",
+        "prediction": "Through activism, mentorship, and art show.",
+        "category": 1,
+        "evidence": [
+          "D10:3",
+          "D5:1",
+          "D9:12",
+          "D9:2"
+        ],
+        "f1": 0.21052631578947367,
+        "bleu1": 0.10380107463819924,
+        "latency_sec": 1.3640556849995846,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2693,
+          "completion_tokens": 11,
+          "total_tokens": 2704
+        },
+        "estimated_prompt_tokens": 3627,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "How many times has Melanie gone to the beach in 2023?",
+        "ground_truth": "2",
+        "prediction": "1",
+        "category": 1,
+        "evidence": [
+          "D10:8",
+          "D6:16"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.48486838000008,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3073,
+          "completion_tokens": 2,
+          "total_tokens": 3075
+        },
+        "estimated_prompt_tokens": 3885,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Caroline join a new activist group?",
+        "ground_truth": "The Tuesday before 20 July 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D10:3"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.5485540830004538,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3049,
+          "completion_tokens": 5,
+          "total_tokens": 3054
+        },
+        "estimated_prompt_tokens": 4152,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Would Melanie be more interested in going to a national park or a theme park?",
+        "ground_truth": "National park; she likes the outdoors",
+        "prediction": "I don't know",
+        "category": 3,
+        "evidence": [
+          "D10:12",
+          "D10:14"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3813450569996348,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2805,
+          "completion_tokens": 5,
+          "total_tokens": 2810
+        },
+        "estimated_prompt_tokens": 3677,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What kind of art does Caroline make?",
+        "ground_truth": "abstract art",
+        "prediction": "Pottery.",
+        "category": 1,
+        "evidence": [
+          "D11:12",
+          "D11:8",
+          "D9:14"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.160555017999286,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2505,
+          "completion_tokens": 4,
+          "total_tokens": 2509
+        },
+        "estimated_prompt_tokens": 3354,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When is Melanie's daughter's birthday?",
+        "ground_truth": "13 August",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D11:1"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3961152500005483,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3030,
+          "completion_tokens": 5,
+          "total_tokens": 3035
+        },
+        "estimated_prompt_tokens": 3921,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Caroline attend a pride parade in August?",
+        "ground_truth": "The Friday before 14 August 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D11:4"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3469018960004178,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2852,
+          "completion_tokens": 5,
+          "total_tokens": 2857
+        },
+        "estimated_prompt_tokens": 3793,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Would Melanie be considered an ally to the transgender community?",
+        "ground_truth": "Yes, she is supportive",
+        "prediction": "I don't know",
+        "category": 3,
+        "evidence": [],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4044964519998757,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3036,
+          "completion_tokens": 5,
+          "total_tokens": 3041
+        },
+        "estimated_prompt_tokens": 4061,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Who supports Caroline when she has a negative experience?",
+        "ground_truth": "Her mentors, family, and friends",
+        "prediction": "Her loved ones",
+        "category": 1,
+        "evidence": [
+          "D12:1",
+          "D3:11"
+        ],
+        "f1": 0.25,
+        "bleu1": 0.17113903967753066,
+        "latency_sec": 1.364118370000142,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2930,
+          "completion_tokens": 4,
+          "total_tokens": 2934
+        },
+        "estimated_prompt_tokens": 4006,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What types of pottery have Melanie and her kids made?",
+        "ground_truth": "bowls, cup",
+        "prediction": "Nature-inspired ones.",
+        "category": 1,
+        "evidence": [
+          "D12:14",
+          "D8:4",
+          "D5:6"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3821183299996846,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2911,
+          "completion_tokens": 5,
+          "total_tokens": 2916
+        },
+        "estimated_prompt_tokens": 3901,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Caroline and Melanie go to a pride fesetival together?",
+        "ground_truth": "2022",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D12:15"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.339454965999721,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2879,
+          "completion_tokens": 5,
+          "total_tokens": 2884
+        },
+        "estimated_prompt_tokens": 3800,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What would Caroline's political leaning likely be?",
+        "ground_truth": "Liberal",
+        "prediction": "I don't know",
+        "category": 3,
+        "evidence": [
+          "D12:1"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.6967792239993287,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3405,
+          "completion_tokens": 5,
+          "total_tokens": 3410
+        },
+        "estimated_prompt_tokens": 4616,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What has Melanie painted?",
+        "ground_truth": "Horse, sunset, sunrise",
+        "prediction": "I don't know",
+        "category": 1,
+        "evidence": [
+          "D13:8",
+          "D8:6",
+          "D1:12"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3880683980005415,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2743,
+          "completion_tokens": 5,
+          "total_tokens": 2748
+        },
+        "estimated_prompt_tokens": 3646,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What are Melanie's pets' names?",
+        "ground_truth": "Oliver, Luna, Bailey",
+        "prediction": "Luna and Oliver",
+        "category": 1,
+        "evidence": [
+          "D13:4",
+          "D7:18"
+        ],
+        "f1": 0.6666666666666666,
+        "bleu1": 0.6666666666666666,
+        "latency_sec": 1.4770519359999525,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2981,
+          "completion_tokens": 5,
+          "total_tokens": 2986
+        },
+        "estimated_prompt_tokens": 3941,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Caroline apply to adoption agencies?",
+        "ground_truth": "The week of 23 August 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D13:1"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.463350411000647,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3115,
+          "completion_tokens": 5,
+          "total_tokens": 3120
+        },
+        "estimated_prompt_tokens": 4177,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Caroline draw a self-portrait?",
+        "ground_truth": "The week before 23 August 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D13:11"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.5444566750002195,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3247,
+          "completion_tokens": 5,
+          "total_tokens": 3252
+        },
+        "estimated_prompt_tokens": 4321,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What subject have Caroline and Melanie both painted?",
+        "ground_truth": "Sunsets",
+        "prediction": "Autumn scenes.",
+        "category": 1,
+        "evidence": [
+          "D14:5",
+          "D8:6"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.2981439430004684,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2707,
+          "completion_tokens": 5,
+          "total_tokens": 2712
+        },
+        "estimated_prompt_tokens": 3636,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What symbols are important to Caroline?",
+        "ground_truth": "Rainbow flag, transgender symbol",
+        "prediction": "Binary gender system and flowers.",
+        "category": 1,
+        "evidence": [
+          "D14:15",
+          "D4:1"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4325464909998118,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2940,
+          "completion_tokens": 7,
+          "total_tokens": 2947
+        },
+        "estimated_prompt_tokens": 3883,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Caroline encounter people on a hike and have a negative experience?",
+        "ground_truth": "The week before 25 August 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D14:1"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.27190673899986,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2685,
+          "completion_tokens": 5,
+          "total_tokens": 2690
+        },
+        "estimated_prompt_tokens": 3539,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Melanie make a plate in pottery class?",
+        "ground_truth": "24 August 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D14:4"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4625523069998962,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3092,
+          "completion_tokens": 5,
+          "total_tokens": 3097
+        },
+        "estimated_prompt_tokens": 4066,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Would Caroline be considered religious?",
+        "ground_truth": "Somewhat, but not extremely religious",
+        "prediction": "I don't know",
+        "category": 3,
+        "evidence": [
+          "D14:19",
+          "D12:1"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.738055069999973,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3605,
+          "completion_tokens": 5,
+          "total_tokens": 3610
+        },
+        "estimated_prompt_tokens": 4769,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What instruments does Melanie play?",
+        "ground_truth": "clarinet and violin",
+        "prediction": "Acoustic guitar",
+        "category": 1,
+        "evidence": [
+          "D15:26",
+          "D2:5"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.5708639069998753,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3095,
+          "completion_tokens": 4,
+          "total_tokens": 3099
+        },
+        "estimated_prompt_tokens": 4058,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What musical artists/bands has Melanie seen?",
+        "ground_truth": "Summer Sounds, Matt Patterson",
+        "prediction": "I don't know",
+        "category": 1,
+        "evidence": [
+          "D15:16",
+          "D11:3"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.5172742360000484,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3070,
+          "completion_tokens": 5,
+          "total_tokens": 3075
+        },
+        "estimated_prompt_tokens": 4047,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Melanie go to the park?",
+        "ground_truth": "27 August 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D15:2"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.593344277000142,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3234,
+          "completion_tokens": 5,
+          "total_tokens": 3239
+        },
+        "estimated_prompt_tokens": 4156,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When is Caroline's youth center putting on a talent show?",
+        "ground_truth": "September 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D15:11"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4203929960003734,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3005,
+          "completion_tokens": 5,
+          "total_tokens": 3010
+        },
+        "estimated_prompt_tokens": 4005,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Would Melanie likely enjoy the song \"The Four Seasons\" by Vivaldi?",
+        "ground_truth": "Yes; it's classical music",
+        "prediction": "I don't know",
+        "category": 3,
+        "evidence": [
+          "D15:28"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.542839685999752,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3229,
+          "completion_tokens": 5,
+          "total_tokens": 3234
+        },
+        "estimated_prompt_tokens": 4232,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What are some changes Caroline has faced during her transition journey?",
+        "ground_truth": "Changes to her body, losing unsupportive friends",
+        "prediction": "Transitioning and acceptance.",
+        "category": 1,
+        "evidence": [
+          "D16:15",
+          "D11:14"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4477441480003108,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3029,
+          "completion_tokens": 6,
+          "total_tokens": 3035
+        },
+        "estimated_prompt_tokens": 4061,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What does Melanie do with her family on hikes?",
+        "ground_truth": "Roast marshmallows, tell stories",
+        "prediction": "They bond over stories.",
+        "category": 1,
+        "evidence": [
+          "D16:4",
+          "D10:12"
+        ],
+        "f1": 0.25,
+        "bleu1": 0.25,
+        "latency_sec": 1.2554341889999705,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2633,
+          "completion_tokens": 6,
+          "total_tokens": 2639
+        },
+        "estimated_prompt_tokens": 3437,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Caroline go biking with friends?",
+        "ground_truth": "The weekend before 13 September 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D16:1"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.2601479830000244,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2628,
+          "completion_tokens": 5,
+          "total_tokens": 2633
+        },
+        "estimated_prompt_tokens": 3454,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "How long has Melanie been practicing art?",
+        "ground_truth": "Since 2016",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D16:8"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3117487340005027,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2760,
+          "completion_tokens": 5,
+          "total_tokens": 2765
+        },
+        "estimated_prompt_tokens": 3689,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What personality traits might Melanie say Caroline has?",
+        "ground_truth": "Thoughtful, authentic, driven",
+        "prediction": "Empathy\nCurious\nOptimistic\nHopeful\nDesire for Growth",
+        "category": 3,
+        "evidence": [
+          "D16:18",
+          "D13:16",
+          "D7:4"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.6299753240000427,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3019,
+          "completion_tokens": 18,
+          "total_tokens": 3037
+        },
+        "estimated_prompt_tokens": 4000,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What transgender-specific events has Caroline attended?",
+        "ground_truth": "Poetry reading, conference",
+        "prediction": "LGBTQ conference",
+        "category": 1,
+        "evidence": [
+          "D17:19",
+          "D15:13"
+        ],
+        "f1": 0.4,
+        "bleu1": 0.3032653298563167,
+        "latency_sec": 1.5740743620008288,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3119,
+          "completion_tokens": 5,
+          "total_tokens": 3124
+        },
+        "estimated_prompt_tokens": 4207,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What book did Melanie read from Caroline's suggestion?",
+        "ground_truth": "\"Becoming Nicole\"",
+        "prediction": "I don't know",
+        "category": 1,
+        "evidence": [
+          "D7:11",
+          "D17:10"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.5945758959996965,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3188,
+          "completion_tokens": 5,
+          "total_tokens": 3193
+        },
+        "estimated_prompt_tokens": 4199,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Melanie's friend adopt a child?",
+        "ground_truth": "2022",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D17:3"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.5026525850007602,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3032,
+          "completion_tokens": 5,
+          "total_tokens": 3037
+        },
+        "estimated_prompt_tokens": 3981,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Melanie get hurt?",
+        "ground_truth": "September 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D17:8"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.6202037920002113,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3402,
+          "completion_tokens": 5,
+          "total_tokens": 3407
+        },
+        "estimated_prompt_tokens": 4434,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Melanie's family go on a roadtrip?",
+        "ground_truth": "The weekend before 20 October 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D18:1"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4307113969998682,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2999,
+          "completion_tokens": 5,
+          "total_tokens": 3004
+        },
+        "estimated_prompt_tokens": 3954,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "How many children does Melanie have?",
+        "ground_truth": "3",
+        "prediction": "I don't know",
+        "category": 1,
+        "evidence": [
+          "D18:1",
+          "D18:7"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.5586750940001366,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3285,
+          "completion_tokens": 5,
+          "total_tokens": 3290
+        },
+        "estimated_prompt_tokens": 4338,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Melanie go on a hike after the roadtrip?",
+        "ground_truth": "19 October 2023",
+        "prediction": "I don't know",
+        "category": 1,
+        "evidence": [
+          "D18:17"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.471597773999747,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3110,
+          "completion_tokens": 5,
+          "total_tokens": 3115
+        },
+        "estimated_prompt_tokens": 4005,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Would Melanie go on another roadtrip soon?",
+        "ground_truth": "Likely no; since this one went badly",
+        "prediction": "I don't know",
+        "category": 3,
+        "evidence": [
+          "D18:3",
+          "D18:1"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4959371860004467,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3161,
+          "completion_tokens": 5,
+          "total_tokens": 3166
+        },
+        "estimated_prompt_tokens": 4108,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What items has Melanie bought?",
+        "ground_truth": "Figurines, shoes",
+        "prediction": "Those figurines",
+        "category": 1,
+        "evidence": [
+          "D19:2",
+          "D7:18"
+        ],
+        "f1": 0.5,
+        "bleu1": 0.5,
+        "latency_sec": 1.4248836360002315,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3029,
+          "completion_tokens": 4,
+          "total_tokens": 3033
+        },
+        "estimated_prompt_tokens": 3969,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Caroline pass the adoption interview?",
+        "ground_truth": "The Friday before 22 October 2023",
+        "prediction": "22 October, 2023",
+        "category": 2,
+        "evidence": [
+          "D19:1"
+        ],
+        "f1": 0.7499999999999999,
+        "bleu1": 0.513417119032592,
+        "latency_sec": 1.6825657960007447,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3163,
+          "completion_tokens": 10,
+          "total_tokens": 3173
+        },
+        "estimated_prompt_tokens": 4268,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "When did Melanie buy the figurines?",
+        "ground_truth": "21 October 2023",
+        "prediction": "I don't know",
+        "category": 2,
+        "evidence": [
+          "D19:2"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.566325205000794,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2976,
+          "completion_tokens": 5,
+          "total_tokens": 2981
+        },
+        "estimated_prompt_tokens": 3925,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Would Caroline want to move back to her home country soon?",
+        "ground_truth": "No; she's in the process of adopting children.",
+        "prediction": "I don't know",
+        "category": 3,
+        "evidence": [
+          "D19:1",
+          "D19:3"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.5607768089994352,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3114,
+          "completion_tokens": 5,
+          "total_tokens": 3119
+        },
+        "estimated_prompt_tokens": 4174,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What did the charity race raise awareness for?",
+        "ground_truth": "mental health",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D2:2"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4234982289999607,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2985,
+          "completion_tokens": 5,
+          "total_tokens": 2990
+        },
+        "estimated_prompt_tokens": 3956,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What did Melanie realize after the charity race?",
+        "ground_truth": "self-care is important",
+        "prediction": "She realized self-care is important.",
+        "category": 4,
+        "evidence": [
+          "D2:3"
+        ],
+        "f1": 0.7499999999999999,
+        "bleu1": 0.6,
+        "latency_sec": 1.583993747999557,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3168,
+          "completion_tokens": 8,
+          "total_tokens": 3176
+        },
+        "estimated_prompt_tokens": 4174,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "How does Melanie prioritize self-care?",
+        "ground_truth": "by carving out some me-time each day for activities like running, reading, or playing the violin",
+        "prediction": "Running and pottery.",
+        "category": 4,
+        "evidence": [
+          "D2:5"
+        ],
+        "f1": 0.1111111111111111,
+        "bleu1": 0.006105212962911393,
+        "latency_sec": 1.4260068169996885,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2994,
+          "completion_tokens": 5,
+          "total_tokens": 2999
+        },
+        "estimated_prompt_tokens": 4006,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What are Caroline's plans for the summer?",
+        "ground_truth": "researching adoption agencies",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D2:8"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3867952020000303,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2925,
+          "completion_tokens": 5,
+          "total_tokens": 2930
+        },
+        "estimated_prompt_tokens": 3840,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What type of individuals does the adoption agency Caroline is considering support?",
+        "ground_truth": "LGBTQ+ individuals",
+        "prediction": "Needy kids",
+        "category": 4,
+        "evidence": [
+          "D2:12"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.2676610899998195,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2645,
+          "completion_tokens": 4,
+          "total_tokens": 2649
+        },
+        "estimated_prompt_tokens": 3587,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Why did Caroline choose the adoption agency?",
+        "ground_truth": "because of their inclusivity and support for LGBTQ+ individuals",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D2:12"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.2869561099996645,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2751,
+          "completion_tokens": 5,
+          "total_tokens": 2756
+        },
+        "estimated_prompt_tokens": 3719,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What is Caroline excited about in the adoption process?",
+        "ground_truth": "creating a family for kids who need one",
+        "prediction": "Starting a new chapter.",
+        "category": 4,
+        "evidence": [
+          "D2:14"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3596002349995615,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2903,
+          "completion_tokens": 6,
+          "total_tokens": 2909
+        },
+        "estimated_prompt_tokens": 3871,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What does Melanie think about Caroline's decision to adopt?",
+        "ground_truth": "she thinks Caroline is doing something amazing and will be an awesome mom",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D2:15"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.6412614470000335,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3329,
+          "completion_tokens": 5,
+          "total_tokens": 3334
+        },
+        "estimated_prompt_tokens": 4440,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "How long have Mel and her husband been married?",
+        "ground_truth": "Mel and her husband have been married for 5 years.",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D3:16"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4627174469997044,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2957,
+          "completion_tokens": 5,
+          "total_tokens": 2962
+        },
+        "estimated_prompt_tokens": 3920,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What does Caroline's necklace symbolize?",
+        "ground_truth": "love, faith, and strength",
+        "prediction": "It symbolizes love, faith, and strength.",
+        "category": 4,
+        "evidence": [
+          "D4:3"
+        ],
+        "f1": 0.8,
+        "bleu1": 0.6666666666666666,
+        "latency_sec": 1.5121330580004724,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2880,
+          "completion_tokens": 11,
+          "total_tokens": 2891
+        },
+        "estimated_prompt_tokens": 3797,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What country is Caroline's grandma from?",
+        "ground_truth": "Sweden",
+        "prediction": "Sweden",
+        "category": 4,
+        "evidence": [
+          "D4:3"
+        ],
+        "f1": 1.0,
+        "bleu1": 1.0,
+        "latency_sec": 1.4166780579998886,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3078,
+          "completion_tokens": 2,
+          "total_tokens": 3080
+        },
+        "estimated_prompt_tokens": 4064,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What was grandma's gift to Caroline?",
+        "ground_truth": "necklace",
+        "prediction": "A gift from my grandma in my home country, Sweden.",
+        "category": 4,
+        "evidence": [
+          "D4:3"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4427147409996905,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2794,
+          "completion_tokens": 13,
+          "total_tokens": 2807
+        },
+        "estimated_prompt_tokens": 3685,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What is Melanie's hand-painted bowl a reminder of?",
+        "ground_truth": "art and self-expression",
+        "prediction": "A friend's support.",
+        "category": 4,
+        "evidence": [
+          "D4:5"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3599889429997347,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2836,
+          "completion_tokens": 6,
+          "total_tokens": 2842
+        },
+        "estimated_prompt_tokens": 3749,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What did Melanie and her family do while camping?",
+        "ground_truth": "explored nature, roasted marshmallows, and went on a hike",
+        "prediction": "They explored nature, roasted marshmallows, and went on a hike.",
+        "category": 4,
+        "evidence": [
+          "D4:8"
+        ],
+        "f1": 0.9411764705882353,
+        "bleu1": 0.8888888888888888,
+        "latency_sec": 1.4845774089999395,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2739,
+          "completion_tokens": 16,
+          "total_tokens": 2755
+        },
+        "estimated_prompt_tokens": 3600,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What kind of counseling and mental health services is Caroline interested in pursuing?",
+        "ground_truth": "working with trans people, helping them accept themselves and supporting their mental health",
+        "prediction": "Counseling for trans people",
+        "category": 4,
+        "evidence": [
+          "D4:13"
+        ],
+        "f1": 0.23529411764705882,
+        "bleu1": 0.052699612280932166,
+        "latency_sec": 1.5536830159999226,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3192,
+          "completion_tokens": 7,
+          "total_tokens": 3199
+        },
+        "estimated_prompt_tokens": 4409,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What workshop did Caroline attend recently?",
+        "ground_truth": "LGBTQ+ counseling workshop",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D4:13"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.5659028569998554,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3264,
+          "completion_tokens": 5,
+          "total_tokens": 3269
+        },
+        "estimated_prompt_tokens": 4331,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What was discussed in the LGBTQ+ counseling workshop?",
+        "ground_truth": "therapeutic methods and how to best work with trans people",
+        "prediction": "Different therapeutic methods",
+        "category": 4,
+        "evidence": [
+          "D4:13"
+        ],
+        "f1": 0.30769230769230765,
+        "bleu1": 0.06464797857627003,
+        "latency_sec": 1.337572784999793,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2671,
+          "completion_tokens": 4,
+          "total_tokens": 2675
+        },
+        "estimated_prompt_tokens": 3599,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What motivated Caroline to pursue counseling?",
+        "ground_truth": "her own journey and the support she received, and how counseling improved her life",
+        "prediction": "Her own journey and support from loved ones.",
+        "category": 4,
+        "evidence": [
+          "D4:15"
+        ],
+        "f1": 0.4761904761904762,
+        "bleu1": 0.3345383928243689,
+        "latency_sec": 1.6264924980005162,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3147,
+          "completion_tokens": 10,
+          "total_tokens": 3157
+        },
+        "estimated_prompt_tokens": 4314,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What kind of place does Caroline want to create for people?",
+        "ground_truth": "a safe and inviting place for people to grow",
+        "prediction": "Safe and loving home",
+        "category": 4,
+        "evidence": [
+          "D4:15"
+        ],
+        "f1": 0.3333333333333333,
+        "bleu1": 0.18393972058572117,
+        "latency_sec": 1.4850947599998108,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2935,
+          "completion_tokens": 5,
+          "total_tokens": 2940
+        },
+        "estimated_prompt_tokens": 3901,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Did Melanie make the black and white bowl in the photo?",
+        "ground_truth": "Yes",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D5:8"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4269570500000555,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2939,
+          "completion_tokens": 5,
+          "total_tokens": 2944
+        },
+        "estimated_prompt_tokens": 3925,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What kind of books does Caroline have in her library?",
+        "ground_truth": "kids' books - classics, stories from different cultures, educational books",
+        "prediction": "Kids' books",
+        "category": 4,
+        "evidence": [
+          "D6:9"
+        ],
+        "f1": 0.3636363636363636,
+        "bleu1": 0.0301973834223185,
+        "latency_sec": 1.5086014429998613,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3174,
+          "completion_tokens": 4,
+          "total_tokens": 3178
+        },
+        "estimated_prompt_tokens": 4189,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What was Melanie's favorite book from her childhood?",
+        "ground_truth": "\"Charlotte's Web\"",
+        "prediction": "Charlotte's Web",
+        "category": 4,
+        "evidence": [
+          "D6:10"
+        ],
+        "f1": 1.0,
+        "bleu1": 1.0,
+        "latency_sec": 1.4803712130005806,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3139,
+          "completion_tokens": 4,
+          "total_tokens": 3143
+        },
+        "estimated_prompt_tokens": 4145,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What book did Caroline recommend to Melanie?",
+        "ground_truth": "\"Becoming Nicole\"",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D7:11"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4910887649994038,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3185,
+          "completion_tokens": 5,
+          "total_tokens": 3190
+        },
+        "estimated_prompt_tokens": 4190,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What did Caroline take away from the book \"Becoming Nicole\"?",
+        "ground_truth": "Lessons on self-acceptance and finding support",
+        "prediction": "Hope and strength.",
+        "category": 4,
+        "evidence": [
+          "D7:13"
+        ],
+        "f1": 0.2222222222222222,
+        "bleu1": 0.12262648039048077,
+        "latency_sec": 1.4371861660001741,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3017,
+          "completion_tokens": 5,
+          "total_tokens": 3022
+        },
+        "estimated_prompt_tokens": 3991,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What are the new shoes that Melanie got used for?",
+        "ground_truth": "Running",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D7:19"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4221526119999908,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2972,
+          "completion_tokens": 5,
+          "total_tokens": 2977
+        },
+        "estimated_prompt_tokens": 3909,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What is Melanie's reason for getting into running?",
+        "ground_truth": "To de-stress and clear her mind",
+        "prediction": "To de-stress",
+        "category": 4,
+        "evidence": [
+          "D7:21"
+        ],
+        "f1": 0.5,
+        "bleu1": 0.1353352832366127,
+        "latency_sec": 1.6148721570007183,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3387,
+          "completion_tokens": 5,
+          "total_tokens": 3392
+        },
+        "estimated_prompt_tokens": 4473,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What does Melanie say running has been great for?",
+        "ground_truth": "Her mental health",
+        "prediction": "It has been great for my headspace.",
+        "category": 4,
+        "evidence": [
+          "D7:24"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.7139722580004673,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3238,
+          "completion_tokens": 10,
+          "total_tokens": 3248
+        },
+        "estimated_prompt_tokens": 4223,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What did Mel and her kids make during the pottery workshop?",
+        "ground_truth": "pots",
+        "prediction": "They made their own pots.",
+        "category": 4,
+        "evidence": [
+          "D8:2"
+        ],
+        "f1": 0.33333333333333337,
+        "bleu1": 0.2,
+        "latency_sec": 1.3915754140007266,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2712,
+          "completion_tokens": 7,
+          "total_tokens": 2719
+        },
+        "estimated_prompt_tokens": 3616,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What kind of pot did Mel and her kids make with clay?",
+        "ground_truth": "a cup with a dog face on it",
+        "prediction": "A pottery bowl.",
+        "category": 4,
+        "evidence": [
+          "D8:4"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.362384707000274,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2716,
+          "completion_tokens": 5,
+          "total_tokens": 2721
+        },
+        "estimated_prompt_tokens": 3596,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What creative project do Mel and her kids do together besides pottery?",
+        "ground_truth": "painting",
+        "prediction": "Painting",
+        "category": 4,
+        "evidence": [
+          "D8:5"
+        ],
+        "f1": 1.0,
+        "bleu1": 1.0,
+        "latency_sec": 1.1947109310003725,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2588,
+          "completion_tokens": 3,
+          "total_tokens": 2591
+        },
+        "estimated_prompt_tokens": 3485,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What did Mel and her kids paint in their latest project in July 2023?",
+        "ground_truth": "a sunset with a palm tree",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D8:6"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.276879807000114,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2695,
+          "completion_tokens": 5,
+          "total_tokens": 2700
+        },
+        "estimated_prompt_tokens": 3549,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What did Caroline see at the council meeting for adoption?",
+        "ground_truth": "many people wanting to create loving homes for children in need",
+        "prediction": "She saw inspiring and emotional presentations.",
+        "category": 4,
+        "evidence": [
+          "D8:9"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4654384539999228,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3025,
+          "completion_tokens": 8,
+          "total_tokens": 3033
+        },
+        "estimated_prompt_tokens": 4043,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What do sunflowers represent according to Caroline?",
+        "ground_truth": "warmth and happiness",
+        "prediction": "warmth and happiness",
+        "category": 4,
+        "evidence": [
+          "D8:11"
+        ],
+        "f1": 1.0,
+        "bleu1": 1.0,
+        "latency_sec": 1.3043188559995542,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2773,
+          "completion_tokens": 5,
+          "total_tokens": 2778
+        },
+        "estimated_prompt_tokens": 3673,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Why are flowers important to Melanie?",
+        "ground_truth": "They remind her to appreciate the small moments and were a part of her wedding decor",
+        "prediction": "They represent growth, beauty and reminding us to appreciate the small moments.",
+        "category": 4,
+        "evidence": [
+          "D8:12"
+        ],
+        "f1": 0.4799999999999999,
+        "bleu1": 0.4152547563801129,
+        "latency_sec": 1.4309731560006185,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2693,
+          "completion_tokens": 15,
+          "total_tokens": 2708
+        },
+        "estimated_prompt_tokens": 3595,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What inspired Caroline's painting for the art show?",
+        "ground_truth": "visiting an LGBTQ center and wanting to capture unity and strength",
+        "prediction": "Visiting a LGBTQ center.",
+        "category": 4,
+        "evidence": [
+          "D9:16"
+        ],
+        "f1": 0.4615384615384615,
+        "bleu1": 0.09697196786440505,
+        "latency_sec": 1.3988848999997572,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2909,
+          "completion_tokens": 7,
+          "total_tokens": 2916
+        },
+        "estimated_prompt_tokens": 3876,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "How often does Melanie go to the beach with her kids?",
+        "ground_truth": "once or twice a year",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D10:10"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.1824596070000553,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2465,
+          "completion_tokens": 5,
+          "total_tokens": 2470
+        },
+        "estimated_prompt_tokens": 3253,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What did Melanie and her family see during their camping trip last year?",
+        "ground_truth": "Perseid meteor shower",
+        "prediction": "They saw nature.",
+        "category": 4,
+        "evidence": [
+          "D10:14"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3226881990003676,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2655,
+          "completion_tokens": 5,
+          "total_tokens": 2660
+        },
+        "estimated_prompt_tokens": 3489,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "How did Melanie feel while watching the meteor shower?",
+        "ground_truth": "in awe of the universe",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D10:18"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.35948238400033,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2711,
+          "completion_tokens": 5,
+          "total_tokens": 2716
+        },
+        "estimated_prompt_tokens": 3512,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Whose birthday did Melanie celebrate recently?",
+        "ground_truth": "Melanie's daughter",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D11:1"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.589286938999976,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3166,
+          "completion_tokens": 5,
+          "total_tokens": 3171
+        },
+        "estimated_prompt_tokens": 4135,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Who performed at the concert at Melanie's daughter's birthday?",
+        "ground_truth": "Matt Patterson",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D11:3"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4222033890000603,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3011,
+          "completion_tokens": 5,
+          "total_tokens": 3016
+        },
+        "estimated_prompt_tokens": 3976,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Why did Melanie choose to use colors and patterns in her pottery project?",
+        "ground_truth": "She wanted to catch the eye and make people smile.",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D12:6"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3102014399992186,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2712,
+          "completion_tokens": 5,
+          "total_tokens": 2717
+        },
+        "estimated_prompt_tokens": 3625,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What pet does Caroline have?",
+        "ground_truth": "guinea pig",
+        "prediction": "Luna and Oliver",
+        "category": 4,
+        "evidence": [
+          "D13:3"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4069136090001848,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2966,
+          "completion_tokens": 5,
+          "total_tokens": 2971
+        },
+        "estimated_prompt_tokens": 3918,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What pets does Melanie have?",
+        "ground_truth": "Two cats and a dog",
+        "prediction": "Luna and Oliver.",
+        "category": 4,
+        "evidence": [
+          "D13:4"
+        ],
+        "f1": 0.28571428571428575,
+        "bleu1": 0.23884377019126307,
+        "latency_sec": 1.4887177210002847,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3133,
+          "completion_tokens": 6,
+          "total_tokens": 3139
+        },
+        "estimated_prompt_tokens": 4088,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Where did Oliver hide his bone once?",
+        "ground_truth": "In Melanie's slipper",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D13:6"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.343816159999733,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2780,
+          "completion_tokens": 5,
+          "total_tokens": 2785
+        },
+        "estimated_prompt_tokens": 3589,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What activity did Caroline used to do with her dad?",
+        "ground_truth": "Horseback riding",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D13:7"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.301187282000683,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2731,
+          "completion_tokens": 5,
+          "total_tokens": 2736
+        },
+        "estimated_prompt_tokens": 3639,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What did Caroline make for a local church?",
+        "ground_truth": "a stained glass window",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D14:17"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4182869199994457,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3093,
+          "completion_tokens": 5,
+          "total_tokens": 3098
+        },
+        "estimated_prompt_tokens": 4102,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What did Caroline find in her neighborhood during her walk?",
+        "ground_truth": "a rainbow sidewalk",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D14:23"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4334435370001302,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2997,
+          "completion_tokens": 5,
+          "total_tokens": 3002
+        },
+        "estimated_prompt_tokens": 3937,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Which song motivates Caroline to be courageous?",
+        "ground_truth": "Brave by Sara Bareilles",
+        "prediction": "Brave",
+        "category": 4,
+        "evidence": [
+          "D15:23"
+        ],
+        "f1": 0.4,
+        "bleu1": 0.049787068367863944,
+        "latency_sec": 1.4099324150001848,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2901,
+          "completion_tokens": 3,
+          "total_tokens": 2904
+        },
+        "estimated_prompt_tokens": 3913,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Which  classical musicians does Melanie enjoy listening to?",
+        "ground_truth": "Bach and Mozart",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D15:28"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.5274228369999037,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3051,
+          "completion_tokens": 5,
+          "total_tokens": 3056
+        },
+        "estimated_prompt_tokens": 4015,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Who is Melanie a fan of in terms of modern music?",
+        "ground_truth": "Ed Sheeran",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D15:28"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.56078939300005,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3264,
+          "completion_tokens": 5,
+          "total_tokens": 3269
+        },
+        "estimated_prompt_tokens": 4309,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "How long has Melanie been creating art?",
+        "ground_truth": "7 years",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D16:7"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.2285650650001116,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2570,
+          "completion_tokens": 5,
+          "total_tokens": 2575
+        },
+        "estimated_prompt_tokens": 3430,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What precautionary sign did Melanie see at the café?",
+        "ground_truth": "A sign stating that someone is not being able to leave",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D16:16"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4034030230004646,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2940,
+          "completion_tokens": 5,
+          "total_tokens": 2945
+        },
+        "estimated_prompt_tokens": 3886,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What advice does Caroline give for getting started with adoption?",
+        "ground_truth": "Do research, find an adoption agency or lawyer, gather necessary documents, and prepare emotionally.",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D17:7"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3480737079999017,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2871,
+          "completion_tokens": 5,
+          "total_tokens": 2876
+        },
+        "estimated_prompt_tokens": 3892,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What setback did Melanie face in October 2023?",
+        "ground_truth": "She got hurt and had to take a break from pottery.",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D17:8"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.5718525720003527,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3294,
+          "completion_tokens": 5,
+          "total_tokens": 3299
+        },
+        "estimated_prompt_tokens": 4236,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What does Melanie do to keep herself busy during her pottery break?",
+        "ground_truth": "Read a book and paint.",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D17:10"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.339476359999935,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2806,
+          "completion_tokens": 5,
+          "total_tokens": 2811
+        },
+        "estimated_prompt_tokens": 3749,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What painting did Melanie show to Caroline on October 13, 2023?",
+        "ground_truth": "A painting inspired by sunsets with a pink sky.",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D17:12"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4122386549997827,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3010,
+          "completion_tokens": 5,
+          "total_tokens": 3015
+        },
+        "estimated_prompt_tokens": 3981,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What kind of painting did Caroline share with Melanie on October 13, 2023?",
+        "ground_truth": "An abstract painting with blue streaks on a wall.",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D17:14"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3841245349995006,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2772,
+          "completion_tokens": 5,
+          "total_tokens": 2777
+        },
+        "estimated_prompt_tokens": 3687,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What was the poetry reading that Caroline attended about?",
+        "ground_truth": "It was a transgender poetry reading where transgender people shared their stories.",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D17:18"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4764691829996082,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2974,
+          "completion_tokens": 5,
+          "total_tokens": 2979
+        },
+        "estimated_prompt_tokens": 3937,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What did the posters at the poetry reading say?",
+        "ground_truth": "\"Trans Lives Matter\"",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D17:19"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4660872169997674,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2986,
+          "completion_tokens": 5,
+          "total_tokens": 2991
+        },
+        "estimated_prompt_tokens": 3984,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What does Caroline's drawing symbolize for her?",
+        "ground_truth": "Freedom and being true to herself.",
+        "prediction": "Her journey towards self-acceptance.",
+        "category": 4,
+        "evidence": [
+          "D17:23"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4002827419999448,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2825,
+          "completion_tokens": 9,
+          "total_tokens": 2834
+        },
+        "estimated_prompt_tokens": 3747,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "How do Melanie and Caroline describe their journey through life together?",
+        "ground_truth": "An ongoing adventure of learning and growing.",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D17:25"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3880443640000522,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2912,
+          "completion_tokens": 5,
+          "total_tokens": 2917
+        },
+        "estimated_prompt_tokens": 3876,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What happened to Melanie's son on their road trip?",
+        "ground_truth": "He got into an accident",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D18:1"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3859586700000364,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2910,
+          "completion_tokens": 5,
+          "total_tokens": 2915
+        },
+        "estimated_prompt_tokens": 3844,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "How did Melanie's son handle the accident?",
+        "ground_truth": "He was scared but reassured by his family",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D18:6",
+          "D18:7"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4097322259995053,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2992,
+          "completion_tokens": 5,
+          "total_tokens": 2997
+        },
+        "estimated_prompt_tokens": 3918,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "How did Melanie feel about her family after the accident?",
+        "ground_truth": "They are important and mean the world to her",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D18:5"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4836515650004003,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3130,
+          "completion_tokens": 5,
+          "total_tokens": 3135
+        },
+        "estimated_prompt_tokens": 4104,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "How did Melanie's children handle the accident?",
+        "ground_truth": "They were scared but resilient",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D18:7"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4782750360000136,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3153,
+          "completion_tokens": 5,
+          "total_tokens": 3158
+        },
+        "estimated_prompt_tokens": 4166,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "How did Melanie feel after the accident?",
+        "ground_truth": "Grateful and thankful for her family",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D18:5"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.3239426720001575,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2783,
+          "completion_tokens": 5,
+          "total_tokens": 2788
+        },
+        "estimated_prompt_tokens": 3619,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What was Melanie's reaction to her children enjoying the Grand Canyon?",
+        "ground_truth": "She was happy and thankful",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D18:5"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4836738630001491,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2945,
+          "completion_tokens": 5,
+          "total_tokens": 2950
+        },
+        "estimated_prompt_tokens": 3838,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What do Melanie's family give her?",
+        "ground_truth": "Strength and motivation",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D18:9"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.5089833490001183,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2992,
+          "completion_tokens": 5,
+          "total_tokens": 2997
+        },
+        "estimated_prompt_tokens": 3912,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "How did Melanie feel about her family supporting her?",
+        "ground_truth": "She appreciated them a lot",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D18:13"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4239354040000762,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2862,
+          "completion_tokens": 5,
+          "total_tokens": 2867
+        },
+        "estimated_prompt_tokens": 3751,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "What did Melanie do after the road trip to relax?",
+        "ground_truth": "Went on a nature walk or hike",
+        "prediction": "I don't know",
+        "category": 4,
+        "evidence": [
+          "D18:17"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4247530009997718,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 2982,
+          "completion_tokens": 5,
+          "total_tokens": 2987
+        },
+        "estimated_prompt_tokens": 3898,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Did Caroline make the black and white bowl in the photo?",
+        "ground_truth": "No",
+        "prediction": "I don't know",
+        "category": 5,
+        "evidence": [
+          "D5:8"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4812719250003283,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3114,
+          "completion_tokens": 5,
+          "total_tokens": 3119
+        },
+        "estimated_prompt_tokens": 4136,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      },
+      {
+        "question": "Is Oscar Melanie's pet?",
+        "ground_truth": "No",
+        "prediction": "Yes",
+        "category": 5,
+        "evidence": [
+          "D13:3"
+        ],
+        "f1": 0.0,
+        "bleu1": 0,
+        "latency_sec": 1.4585395650001374,
+        "tokens": {
+          "calls": 1,
+          "prompt_tokens": 3116,
+          "completion_tokens": 2,
+          "total_tokens": 3118
+        },
+        "estimated_prompt_tokens": 4053,
+        "context_budget": 14336,
+        "over_budget_by": 0,
+        "working_packets_removed": 0,
+        "still_over_budget": false,
+        "error": null
+      }
+    ]
+  }
+]

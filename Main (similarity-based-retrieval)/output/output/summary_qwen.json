@@ -1,0 +1,43 @@
+{
+  "model": "qwen",
+  "questions": 154,
+  "total_seconds": 4105.237450301,
+  "avg_latency_sec": 1.445186072902619,
+  "max_latency_sec": 1.738055069999973,
+  "memory_organization_tokens": 643414,
+  "question_tokens": 458376,
+  "total_tokens": 1101790,
+  "avg_question_tokens": 2976.4675324675327,
+  "questions_over_budget": 0,
+  "questions_still_over_budget": 0,
+  "questions_with_llm_error": 0,
+  "f1": 0.12509890910558352,
+  "bleu1": 0.09666940404203037,
+  "by_category": {
+    "1": {
+      "count": 32,
+      "f1": 0.1800502677147414,
+      "bleu1": 0.14887408107568653
+    },
+    "2": {
+      "count": 37,
+      "f1": 0.059909909909909916,
+      "bleu1": 0.048286876903024106
+    },
+    "3": {
+      "count": 13,
+      "f1": 0.02197802197802198,
+      "bleu1": 0.019230769230769232
+    },
+    "4": {
+      "count": 70,
+      "f1": 0.1571606069001027,
+      "bleu1": 0.11552147403769737
+    },
+    "5": {
+      "count": 2,
+      "f1": 0.0,
+      "bleu1": 0.0
+    }
+  }
+}

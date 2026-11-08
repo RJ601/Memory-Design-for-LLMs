@@ -1,0 +1,36 @@
+Next steps checklist
+
+1. Run the pipeline on one conversation only (data[:1]).
+
+2. Log the full prompt context per question in the trajectory:
+the query
+the working-memory dialogues sent (after trimming)
+the retrieved episodic packets
+the retrieved semantic items (profile, traits, data, agent traits)
+the whole prompt
+the LLM response
+Put it next to question, ground_truth and evidence. Then check whether the retrieved text contains the evidence turns for that question.
+
+Information:
+The evidence field in the trajectory is copied unchanged from LoCoMo’s qa entry (qa.get("evidence", []) in controller.py). It lists the dialogue turns that the answer to that question comes from.
+Format: D<session>:<turn>. For example, D3:5 is turn 5 of session_3. These ids match the dia_id field on each turn in locomo10.json.
+
+3. Read memory_organization.errors in the trajectory (look for invalid reply vs model call failed). Also open the memory JSONs (memory/semantic.json, memory/episodic.json, memory/working.json) alongside the trajectory, to see what was actually stored.
+
+4. Check how MemoryOS and A-Mem enforce JSON, then fix our pipeline (skip only the failing packet, consider a JSON schema in format).
+Rerun until no LLM errors, then check F1.
+
+5. If F1 is still low, check wrong answers against the query, logged retrievals, prompt and evidence in trajectory.
+What is going wrong?
+Possible Tune: episodic capacity, top in episodic retrieve, TOP_K. and then working memory capacity if required.
+
+Run all 10 conversations with Qwen on Colab (python -u controller.py qwen). Download output.zip.
+
+Run all 10 with Llama (python -u controller.py llama) using the same settings. Download results.
+
+Set up MemoryOS with the same model, same data, same question filtering (category 5 skipped) and same F1 and BLEU code.
+
+Run MemoryOS on Qwen and Llama.
+
+Compare summary_*.json for all runs: F1, BLEU, latency, tokens, per category.
+Report: cite MemoryOS and A-Mem prompts, note the input format difference (names and dates in our packets), and mention that 3B models were used.
