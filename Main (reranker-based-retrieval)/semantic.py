@@ -6,12 +6,12 @@ import os
 
 # calls the llm, validates the reply and returns clean python data
 from prompts import (
-    extract_user_profile,           
-    extract_user_traits_and_data,    
-    extract_agent_traits,           
-    merge_user_traits,               
-    merge_user_data,                
-    merge_agent_traits,              
+    extract_user_profile,
+    extract_user_traits_and_data,
+    extract_agent_traits,
+    merge_user_traits,
+    merge_user_data,
+    merge_agent_traits,
 )
 
 MEMORY_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output", "memory")                              # folder where all memory files live

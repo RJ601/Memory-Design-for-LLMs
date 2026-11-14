@@ -234,7 +234,7 @@ def _merge(prompt, system, parse, limit):
             raise ValueError(f"the merged result is {total} characters, over the limit of {limit}; shorten it")
         """
         return items
-        
+
     return _ask(_messages(system, prompt), check)
 
 
@@ -255,7 +255,7 @@ prompt_create_node = """Generate a structured analysis of the following content 
                     // Don't include keywords that are the name of the speaker or time
                     // At least three keywords, but don't be too redundant.
                 ],
-                "context": 
+                "context":
                     // one sentence summarizing:
                     // - Main topic/domain
                     // - Key arguments/points
@@ -365,7 +365,7 @@ def extract_user_traits_and_data(packets):
 
 prompt_agent_traits = """
 # Assistant Knowledge Extraction Task
-Analyze the conversation and extract any fact or identity traits about the assistant. 
+Analyze the conversation and extract any fact or identity traits about the assistant.
 If no traits can be extracted, reply with "None". Use the following format for output:
 The generated content should be as concise as possible — the more concise, the better.
 【Assistant Knowledge】
