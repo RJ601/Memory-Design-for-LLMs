@@ -4,9 +4,10 @@ Information:
 The evidence field in the trajectory is copied unchanged from LoCoMo’s qa entry (qa.get("evidence", []) in controller.py). It lists the dialogue turns that the answer to that question comes from.
 Format: D<session>:<turn>. For example, D3:5 is turn 5 of session_3. These ids match the dia_id field on each turn in locomo10.json.
 
-3. log memory capacities (working and episodic), model, top-k ki k value, no, of neighbours and f1 score in experiment.xlsx
+1. log memory capacities (working and episodic), model, top-k ki k value, no, of neighbours and f1 score in experiment.xlsx
 
-4. summary should tell total memory organization tokens (query + response), QA tokens (query + response)
+2. summary should tell f1 score per category as well
+total memory organization tokens (query + response), QA tokens (query + response)
 total = memory organization tokens (query + response), QA tokens (query + response)
 get total characters in conversation 
 divide memory organization tokens by characters * 10000 = tokens per 10000 characters
@@ -15,18 +16,24 @@ divide total tokens by characters * 10000 = tokens per 10000 characters
 
 we will later record this for memoryOS and A-mem as well
 
-5. Issues identified:
+3. Issues identified:
 i. retrieval brings up a single dialogue that mentions that thing. Actual context is in previous dialogues. 
 MemoryOS ka continuation check was a good idea. 
 what if instead of a single packet, we combine multiple packets as one? Put a character length limit there
-ii. 2 characters. possible user mixup in semantic mem
+ii. 2 characters. possible user mixup in semantic mem. Does this need fixing? Real mein tou user ek hi hota hai na? How to fix this?
 
-6. experiment with top-k and num of neighbours
+4. memoryOS add token recording the same way, and latency as well. Remove suc load of I/O as that might count in latency
+
+5. run memoryOS on the same convo, record overall f1 score for the four categories
+
+6. Experiment with increasing and decreasing percentages of eviction 
+
+7. experiment with top-k and num of neighbours
 experiment with episodic memory capacity
 
-Run all 10 conversations with Qwen on Colab (python -u controller.py qwen). Download output.zip.
+8. Run all 10 conversations with Qwen on Colab (python -u controller.py qwen). Download output.zip.
 
-Run all 10 with Llama (python -u controller.py llama) using the same settings. Download results.
+9. Run all 10 with Llama (python -u controller.py llama) using the same settings. Download results.
 
 Set up MemoryOS with the same model, same data, same question filtering (category 5 skipped) and same F1 and BLEU code.
 
