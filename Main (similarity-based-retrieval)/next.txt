@@ -1,28 +1,28 @@
 Next steps checklist
 
-1. Run the pipeline on one conversation only (data[:1]).
-
-2. Log the full prompt context per question in the trajectory:
-the query
-the working-memory dialogues sent (after trimming)
-the retrieved episodic packets
-the retrieved semantic items (profile, traits, data, agent traits)
-the whole prompt
-the LLM response
-Put it next to question, ground_truth and evidence. Then check whether the retrieved text contains the evidence turns for that question.
-
 Information:
 The evidence field in the trajectory is copied unchanged from LoCoMo’s qa entry (qa.get("evidence", []) in controller.py). It lists the dialogue turns that the answer to that question comes from.
 Format: D<session>:<turn>. For example, D3:5 is turn 5 of session_3. These ids match the dia_id field on each turn in locomo10.json.
 
-3. Read memory_organization.errors in the trajectory (look for invalid reply vs model call failed). Also open the memory JSONs (memory/semantic.json, memory/episodic.json, memory/working.json) alongside the trajectory, to see what was actually stored.
+3. log memory capacities (working and episodic), model, top-k ki k value, no, of neighbours and f1 score in experiment.xlsx
 
-4. Check how MemoryOS and A-Mem enforce JSON, then fix our pipeline (skip only the failing packet, consider a JSON schema in format).
-Rerun until no LLM errors, then check F1.
+4. summary should tell total memory organization tokens (query + response), QA tokens (query + response)
+total = memory organization tokens (query + response), QA tokens (query + response)
+get total characters in conversation 
+divide memory organization tokens by characters * 10000 = tokens per 10000 characters
+divide QA tokens by characters * 10000 = tokens per 10000 characters
+divide total tokens by characters * 10000 = tokens per 10000 characters
 
-5. If F1 is still low, check wrong answers against the query, logged retrievals, prompt and evidence in trajectory.
-What is going wrong?
-Possible Tune: episodic capacity, top in episodic retrieve, TOP_K. and then working memory capacity if required.
+we will later record this for memoryOS and A-mem as well
+
+5. Issues identified:
+i. retrieval brings up a single dialogue that mentions that thing. Actual context is in previous dialogues. 
+MemoryOS ka continuation check was a good idea. 
+what if instead of a single packet, we combine multiple packets as one? Put a character length limit there
+ii. 2 characters. possible user mixup in semantic mem
+
+6. experiment with top-k and num of neighbours
+experiment with episodic memory capacity
 
 Run all 10 conversations with Qwen on Colab (python -u controller.py qwen). Download output.zip.
 

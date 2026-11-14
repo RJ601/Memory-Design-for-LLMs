@@ -242,6 +242,13 @@ def answer(question, wm, em, sm):
         "working_packets_removed": removed,
         "still_over_budget": still_over,
         "error": error,
+        # everything that went into the prompt for this question, for checking retrieval later
+        "context": {
+            "query": query,                            # the full query sent (answer-format wrapper + question)
+            "working_dialogues": working,              # working-memory packets actually sent (after trimming)
+            "retrieved_episodic": retrieved_episodic,  # packets retrieved from episodic memory
+            "retrieved_semantic": retrieved_semantic,  # user_profile, user_traits, user_data, agent_traits
+        },
     }
 
 
