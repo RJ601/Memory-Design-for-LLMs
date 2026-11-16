@@ -20,6 +20,8 @@ we will later record this for memoryOS and A-mem as well. How do they log/calcul
 i. retrieval brings up a single dialogue that mentions that thing. Actual context is in previous dialogues. 
 MemoryOS ka continuation check was a good idea. 
 what if instead of a single packet, we combine multiple packets as one? Put a character length limit there
+analyses per packet not per node
+after every node addition or merge, redo the node for keywords, context etc
 ii. 2 characters. possible user mixup in semantic mem. Does this need fixing? Real mein tou user ek hi hota hai na? How to fix this?
 Does memoryOS handle the semantic memory mixup issue?
 
