@@ -14,7 +14,7 @@ divide memory organization tokens by characters * 10000 = tokens per 10000 chara
 divide QA tokens by characters * 10000 = tokens per 10000 characters
 divide total tokens by characters * 10000 = tokens per 10000 characters
 
-we will later record this for memoryOS and A-mem as well
+we will later record this for memoryOS and A-mem as well. How do they log/calculate tokens anyway?
 
 3. Issues identified:
 i. retrieval brings up a single dialogue that mentions that thing. Actual context is in previous dialogues. 
