@@ -5,12 +5,12 @@
       {
         "query": "",
         "response": "Melanie: Hey Caroline, since we last chatted, I've had a lot of things happening to me. I ran a charity race for mental health last Saturday \u2013 it was really rewarding. Really made me think about taking care of our minds.",
-        "timestamp": "2026-11-08T01:40:44.238501"
+        "timestamp": "2026-11-21T13:03:19.724127"
       },
       {
         "query": "(1:14 pm on 25 May, 2023) Caroline: That charity race sounds great, Mel! Making a difference & raising awareness for mental health is super rewarding - I'm really proud of you for taking part!",
         "response": "Melanie: Thanks, Caroline! The event was really thought-provoking. I'm starting to realize that self-care is really important. It's a journey for me, but when I look after myself, I'm able to better look after my family.",
-        "timestamp": "2026-11-08T01:40:44.238503"
+        "timestamp": "2026-11-21T13:03:19.724129"
       }
     ],
     "keywords": [
@@ -412,9 +412,9 @@
       0.05809227004647255
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:41:21.474254",
-    "last_updated": "2026-11-08T01:41:22.707581",
-    "created_at": "2026-11-08T01:41:21.474254",
+    "last_accessed": "2026-11-21T13:03:57.635865",
+    "last_updated": "2026-11-21T13:03:58.874260",
+    "created_at": "2026-11-21T13:03:57.635865",
     "analyzed": true,
     "heat_score": 2.0,
     "related_node_ids": [
@@ -460,7 +460,7 @@
       {
         "query": "(7:55 pm on 9 June, 2023) Caroline: Looks like you had a great day! How was it? You all look so happy!",
         "response": "Melanie: It so fun! We played games, ate good food, and just hung out together. Family moments make life awesome.",
-        "timestamp": "2026-11-08T01:44:02.464439"
+        "timestamp": "2026-11-21T13:06:22.386933"
       }
     ],
     "keywords": [
@@ -861,9 +861,9 @@
       0.018371326848864555
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:47:03.850798",
-    "last_updated": "2026-11-08T01:47:03.850798",
-    "created_at": "2026-11-08T01:47:03.850798",
+    "last_accessed": "2026-11-21T13:08:54.078673",
+    "last_updated": "2026-11-21T13:08:54.078673",
+    "created_at": "2026-11-21T13:08:54.078673",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -920,7 +920,7 @@
       {
         "query": "(7:55 pm on 9 June, 2023) Caroline: Sounds great, Mel! Glad you had a great time. Cherish the moments - they're the best!",
         "response": "Melanie: Absolutely, Caroline! I cherish time with family. It's when I really feel alive and happy.",
-        "timestamp": "2026-11-08T01:44:02.464444"
+        "timestamp": "2026-11-21T13:06:22.386938"
       }
     ],
     "keywords": [
@@ -1321,9 +1321,9 @@
       0.029180124402046204
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:47:04.981413",
-    "last_updated": "2026-11-08T01:47:04.981413",
-    "created_at": "2026-11-08T01:47:04.981413",
+    "last_accessed": "2026-11-21T13:08:55.074120",
+    "last_updated": "2026-11-21T13:08:55.074120",
+    "created_at": "2026-11-21T13:08:55.074120",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -1383,7 +1383,7 @@
       {
         "query": "(7:55 pm on 9 June, 2023) Caroline: I 100% agree, Mel. Hanging with loved ones is amazing and brings so much happiness. Those moments really make me thankful. Family is everything.",
         "response": "",
-        "timestamp": "2026-11-08T01:44:07.698570"
+        "timestamp": "2026-11-21T13:06:26.830285"
       }
     ],
     "keywords": [
@@ -1784,9 +1784,9 @@
       0.018605053424835205
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:47:06.332544",
-    "last_updated": "2026-11-08T01:47:06.332544",
-    "created_at": "2026-11-08T01:47:06.332544",
+    "last_accessed": "2026-11-21T13:08:56.251856",
+    "last_updated": "2026-11-21T13:08:56.251856",
+    "created_at": "2026-11-21T13:08:56.251856",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -1846,7 +1846,7 @@
       {
         "query": "(10:37 am on 27 June, 2023) Caroline: Hey Melanie! Long time no talk! A lot's been going on in my life! Take a look at this.",
         "response": "Melanie: Hey, Caroline! Nice to hear from you! Love the necklace, any special meaning to it?",
-        "timestamp": "2026-11-08T01:44:07.698592"
+        "timestamp": "2026-11-21T13:06:26.830302"
       }
     ],
     "keywords": [
@@ -2247,9 +2247,9 @@
       -0.04664190858602524
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:47:08.530674",
-    "last_updated": "2026-11-08T01:47:08.530674",
-    "created_at": "2026-11-08T01:47:08.530674",
+    "last_accessed": "2026-11-21T13:08:58.195495",
+    "last_updated": "2026-11-21T13:08:58.195495",
+    "created_at": "2026-11-21T13:08:58.195495",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -2283,7 +2283,7 @@
       {
         "query": "(10:37 am on 27 June, 2023) Caroline: Thanks, Melanie! This necklace is super special to me - a gift from my grandma in my home country, Sweden. She gave it to me when I was young, and it stands for love, faith and strength. It's like a reminder of my roots and all the love and support I get from my family.",
         "response": "Melanie: That's gorgeous, Caroline! It's awesome what items can mean so much to us, right? Got any other objects that you treasure, like that necklace?",
-        "timestamp": "2026-11-08T01:44:07.698598"
+        "timestamp": "2026-11-21T13:06:26.830307"
       }
     ],
     "keywords": [
@@ -2684,9 +2684,9 @@
       -0.014731553383171558
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:47:10.038193",
-    "last_updated": "2026-11-08T01:47:10.038193",
-    "created_at": "2026-11-08T01:47:10.038193",
+    "last_accessed": "2026-11-21T13:08:59.479008",
+    "last_updated": "2026-11-21T13:08:59.479008",
+    "created_at": "2026-11-21T13:08:59.479008",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -2726,7 +2726,7 @@
       {
         "query": "(10:37 am on 27 June, 2023) Caroline: Yep, Melanie! I've got some other stuff with sentimental value, like my hand-painted bowl. A friend made it for my 18th birthday ten years ago. The pattern and colors are awesome-- it reminds me of art and self-expression.",
         "response": "Melanie: That sounds great, Caroline! It's awesome having stuff around that make us think of good connections and times. Actually, I just took my fam camping in the mountains last week - it was a really nice time together!",
-        "timestamp": "2026-11-08T01:45:33.564181"
+        "timestamp": "2026-11-21T13:07:38.037334"
       }
     ],
     "keywords": [
@@ -3127,9 +3127,9 @@
       0.020165910944342613
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:47:11.411469",
-    "last_updated": "2026-11-08T01:47:11.411469",
-    "created_at": "2026-11-08T01:47:11.411469",
+    "last_accessed": "2026-11-21T13:09:00.641725",
+    "last_updated": "2026-11-21T13:09:00.641725",
+    "created_at": "2026-11-21T13:09:00.641725",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -3151,7 +3151,7 @@
       {
         "query": "(10:37 am on 27 June, 2023) Caroline: Sounds great, Mel. Glad you made some new family mems. How was it? Anything fun?",
         "response": "Melanie: It was an awesome time, Caroline! We explored nature, roasted marshmallows around the campfire and even went on a hike. The view from the top was amazing! The 2 younger kids love nature. It was so special having these moments together as a family - I'll never forget it!",
-        "timestamp": "2026-11-08T01:45:33.564200"
+        "timestamp": "2026-11-21T13:07:38.037348"
       }
     ],
     "keywords": [
@@ -3552,9 +3552,9 @@
       -0.00524536008015275
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:48:51.829550",
-    "last_updated": "2026-11-08T01:48:51.829550",
-    "created_at": "2026-11-08T01:48:51.829550",
+    "last_accessed": "2026-11-21T13:10:25.243818",
+    "last_updated": "2026-11-21T13:10:25.243818",
+    "created_at": "2026-11-21T13:10:25.243818",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -3605,7 +3605,7 @@
       {
         "query": "(10:37 am on 27 June, 2023) Caroline: That's awesome, Melanie! Family moments like that are so special. Glad y'all had such a great time.",
         "response": "Melanie: Thanks, Caroline! Family time matters to me. What's up with you lately?",
-        "timestamp": "2026-11-08T01:45:33.564205"
+        "timestamp": "2026-11-21T13:07:38.037353"
       }
     ],
     "keywords": [
@@ -4006,9 +4006,9 @@
       -0.01144096814095974
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:48:53.210608",
-    "last_updated": "2026-11-08T01:48:53.210608",
-    "created_at": "2026-11-08T01:48:53.210608",
+    "last_accessed": "2026-11-21T13:10:26.414957",
+    "last_updated": "2026-11-21T13:10:26.414957",
+    "created_at": "2026-11-21T13:10:26.414957",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -4063,12 +4063,12 @@
       {
         "query": "(10:37 am on 27 June, 2023) Caroline: Lately, I've been looking into counseling and mental health as a career. I want to help people who have gone through the same things as me.",
         "response": "Melanie: Sounds great! What kind of counseling and mental health services do you want to persue?",
-        "timestamp": "2026-11-08T01:47:02.362801"
+        "timestamp": "2026-11-21T13:08:52.806354"
       },
       {
         "query": "(4:33 pm on 12 July, 2023) Caroline: Thanks, Mell! I'm still looking into counseling and mental health jobs. It's important to me that people have someone to talk to, and I want to help make that happen.",
         "response": "Melanie: Wow, Caroline! You're so inspiring for wanting to help others with their mental health. What's pushing you to keep going forward with it?",
-        "timestamp": "2026-11-08T01:50:41.961740"
+        "timestamp": "2026-11-21T13:11:57.697653"
       }
     ],
     "keywords": [
@@ -4470,9 +4470,9 @@
       0.05842708796262741
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:48:54.740480",
-    "last_updated": "2026-11-08T01:55:22.405498",
-    "created_at": "2026-11-08T01:48:54.740480",
+    "last_accessed": "2026-11-21T13:10:27.725108",
+    "last_updated": "2026-11-21T13:15:51.546860",
+    "created_at": "2026-11-21T13:10:27.725108",
     "analyzed": false,
     "heat_score": 2.0,
     "related_node_ids": [
@@ -4498,7 +4498,7 @@
       {
         "query": "(10:37 am on 27 June, 2023) Caroline: I'm still figuring out the details, but I'm thinking of working with trans people, helping them accept themselves and supporting their mental health. Last Friday, I went to an LGBTQ+ counseling workshop and it was really enlightening. They talked about different therapeutic methods and how to best work with trans people. Seeing how passionate these pros were about making a safe space for people like me was amazing.",
         "response": "Melanie: Woah, Caroline, it sounds like you're doing some impressive work. It's inspiring to see your dedication to helping others. What motivated you to pursue counseling?",
-        "timestamp": "2026-11-08T01:47:02.362826"
+        "timestamp": "2026-11-21T13:08:52.806372"
       }
     ],
     "keywords": [
@@ -4899,9 +4899,9 @@
       0.039377521723508835
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:48:56.963043",
-    "last_updated": "2026-11-08T01:48:56.963043",
-    "created_at": "2026-11-08T01:48:56.963043",
+    "last_accessed": "2026-11-21T13:10:29.640880",
+    "last_updated": "2026-11-21T13:10:29.640880",
+    "created_at": "2026-11-21T13:10:29.640880",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -4942,7 +4942,7 @@
       {
         "query": "(10:37 am on 27 June, 2023) Caroline: Thanks, Melanie. It really mattered. My own journey and the support I got made a huge difference. Now I want to help people go through it too. I saw how counseling and support groups improved my life, so I started caring more about mental health and understanding myself. Now I'm passionate about creating a safe, inviting place for people to grow.",
         "response": "Melanie: Wow, Caroline! You've gained so much from your own experience. Your passion and hard work to help others is awesome. Keep it up, you're making a big impact!",
-        "timestamp": "2026-11-08T01:47:02.362832"
+        "timestamp": "2026-11-21T13:08:52.806377"
       }
     ],
     "keywords": [
@@ -5343,9 +5343,9 @@
       0.036678701639175415
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:48:58.388408",
-    "last_updated": "2026-11-08T01:48:58.388408",
-    "created_at": "2026-11-08T01:48:58.388408",
+    "last_accessed": "2026-11-21T13:10:30.839266",
+    "last_updated": "2026-11-21T13:10:30.839266",
+    "created_at": "2026-11-21T13:10:30.839266",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -5406,7 +5406,7 @@
       {
         "query": "(10:37 am on 27 June, 2023) Caroline: Thanks, Melanie! Your kind words mean a lot.",
         "response": "Melanie: Congrats Caroline! Good on you for going after what you really care about.",
-        "timestamp": "2026-11-08T01:47:07.215070"
+        "timestamp": "2026-11-21T13:08:57.077808"
       }
     ],
     "keywords": [
@@ -5807,9 +5807,9 @@
       0.034018222242593765
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:48:59.642115",
-    "last_updated": "2026-11-08T01:48:59.642115",
-    "created_at": "2026-11-08T01:48:59.642115",
+    "last_accessed": "2026-11-21T13:10:31.898811",
+    "last_updated": "2026-11-21T13:10:31.898811",
+    "created_at": "2026-11-21T13:10:31.898811",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -5824,7 +5824,7 @@
       {
         "query": "(1:36 pm on 3 July, 2023) Caroline: Since we last spoke, some big things have happened. Last week I went to an LGBTQ+ pride parade. Everyone was so happy and it made me feel like I belonged. It showed me how much our community has grown, it was amazing!",
         "response": "Melanie: Wow, Caroline, sounds like the parade was an awesome experience! It's great to see the love and support for the LGBTQ+ community. Congrats! Has this experience influenced your goals at all?",
-        "timestamp": "2026-11-08T01:47:07.215094"
+        "timestamp": "2026-11-21T13:08:57.077826"
       }
     ],
     "keywords": [
@@ -6225,9 +6225,9 @@
       0.0028173434548079967
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:49:02.130824",
-    "last_updated": "2026-11-08T01:49:02.130824",
-    "created_at": "2026-11-08T01:49:02.130824",
+    "last_accessed": "2026-11-21T13:10:34.045364",
+    "last_updated": "2026-11-21T13:10:34.045364",
+    "created_at": "2026-11-21T13:10:34.045364",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -6267,7 +6267,7 @@
       {
         "query": "(1:36 pm on 3 July, 2023) Caroline: Thanks, Mel! It really motivated me for sure. Talking to the community made me want to use my story to help others too - I'm still thinking that counseling and mental health is the way to go. I'm super excited to give back.",
         "response": "Melanie: Wow, Caroline! That's great! I just signed up for a pottery class yesterday. It's like therapy for me, letting me express myself and get creative. Have you found any activities that make you feel the same way?",
-        "timestamp": "2026-11-08T01:47:07.215099"
+        "timestamp": "2026-11-21T13:08:57.077830"
       }
     ],
     "keywords": [
@@ -6668,9 +6668,9 @@
       0.030587593093514442
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:49:03.705753",
-    "last_updated": "2026-11-08T01:49:03.705753",
-    "created_at": "2026-11-08T01:49:03.705753",
+    "last_accessed": "2026-11-21T13:10:35.367760",
+    "last_updated": "2026-11-21T13:10:35.367760",
+    "created_at": "2026-11-21T13:10:35.367760",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -6734,7 +6734,7 @@
       {
         "query": "(1:36 pm on 3 July, 2023) Caroline: Wow, Melanie! I'm getting creative too, just learning the piano. What made you try pottery?",
         "response": "Melanie: I'm a big fan of pottery - the creativity and skill is awesome. Plus, making it is so calming. Look at this!",
-        "timestamp": "2026-11-08T01:48:50.053469"
+        "timestamp": "2026-11-21T13:10:23.767416"
       }
     ],
     "keywords": [
@@ -7135,9 +7135,9 @@
       0.06812767684459686
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:49:04.876669",
-    "last_updated": "2026-11-08T01:49:04.876669",
-    "created_at": "2026-11-08T01:49:04.876669",
+    "last_accessed": "2026-11-21T13:10:36.363520",
+    "last_updated": "2026-11-21T13:10:36.363520",
+    "created_at": "2026-11-21T13:10:36.363520",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -7190,7 +7190,7 @@
       {
         "query": "(1:36 pm on 3 July, 2023) Caroline: That bowl is gorgeous! The black and white design looks so fancy. Did you make it?",
         "response": "Melanie: Thanks, Caroline! Yeah, I made this bowl in my class. It took some work, but I'm pretty proud of it.",
-        "timestamp": "2026-11-08T01:48:50.053494"
+        "timestamp": "2026-11-21T13:10:23.767434"
       }
     ],
     "keywords": [
@@ -7591,9 +7591,9 @@
       0.03864465653896332
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:49:07.093462",
-    "last_updated": "2026-11-08T01:49:07.093462",
-    "created_at": "2026-11-08T01:49:07.093462",
+    "last_accessed": "2026-11-21T13:10:38.223292",
+    "last_updated": "2026-11-21T13:10:38.223292",
+    "created_at": "2026-11-21T13:10:38.223292",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -7623,7 +7623,7 @@
       {
         "query": "(1:36 pm on 3 July, 2023) Caroline: Nice job! You really put in the work and it definitely shows. Your creativity looks great!",
         "response": "Melanie: Thanks, Caroline! Your kind words mean a lot. Pottery is a huge part of my life, not just a hobby - it helps me express my emotions. Clay is incredible, it brings me so much joy!",
-        "timestamp": "2026-11-08T01:48:50.053499"
+        "timestamp": "2026-11-21T13:10:23.767439"
       }
     ],
     "keywords": [
@@ -8024,9 +8024,9 @@
       0.024284861981868744
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:49:08.752915",
-    "last_updated": "2026-11-08T01:49:08.752915",
-    "created_at": "2026-11-08T01:49:08.752915",
+    "last_accessed": "2026-11-21T13:10:39.633105",
+    "last_updated": "2026-11-21T13:10:39.633105",
+    "created_at": "2026-11-21T13:10:39.633105",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -8069,7 +8069,7 @@
       {
         "query": "(1:36 pm on 3 July, 2023) Caroline: Wow, Mel, I'm so stoked for you that art is helping you express yourself and bring you joy! Keep it up!",
         "response": "Melanie: Thanks, Caroline! I'm excited to see where pottery takes me. Anything coming up you're looking forward to?",
-        "timestamp": "2026-11-08T01:48:55.586568"
+        "timestamp": "2026-11-21T13:10:28.478725"
       }
     ],
     "keywords": [
@@ -8470,9 +8470,9 @@
       0.03335040807723999
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:49:10.029536",
-    "last_updated": "2026-11-08T01:49:10.029536",
-    "created_at": "2026-11-08T01:49:10.029536",
+    "last_accessed": "2026-11-21T13:10:40.709021",
+    "last_updated": "2026-11-21T13:10:40.709021",
+    "created_at": "2026-11-21T13:10:40.709021",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -8508,7 +8508,7 @@
       {
         "query": "(1:36 pm on 3 July, 2023) Caroline: Thanks Mel! I'm going to a transgender conference this month. I'm so excited to meet other people in the community and learn more about advocacy. It's gonna be great!",
         "response": "Melanie: Sounds awesome, Caroline! Have a great time and learn a lot. Have fun!",
-        "timestamp": "2026-11-08T01:48:55.586608"
+        "timestamp": "2026-11-21T13:10:28.478742"
       }
     ],
     "keywords": [
@@ -8909,9 +8909,9 @@
       0.03373846039175987
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:50:38.264254",
-    "last_updated": "2026-11-08T01:50:38.264254",
-    "created_at": "2026-11-08T01:50:38.264254",
+    "last_accessed": "2026-11-21T13:11:54.547828",
+    "last_updated": "2026-11-21T13:11:54.547828",
+    "created_at": "2026-11-21T13:11:54.547828",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -8938,7 +8938,7 @@
       {
         "query": "(1:36 pm on 3 July, 2023) Caroline: Cool, thanks Mel! Can't wait. I'll keep ya posted. Bye!",
         "response": "Melanie: Bye, Caroline! Can't wait to hear about it. Have fun and stay safe!",
-        "timestamp": "2026-11-08T01:48:55.586614"
+        "timestamp": "2026-11-21T13:10:28.478746"
       }
     ],
     "keywords": [
@@ -9339,9 +9339,9 @@
       0.03510351851582527
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:50:39.605597",
-    "last_updated": "2026-11-08T01:50:39.605597",
-    "created_at": "2026-11-08T01:50:39.605597",
+    "last_accessed": "2026-11-21T13:11:55.674448",
+    "last_updated": "2026-11-21T13:11:55.674448",
+    "created_at": "2026-11-21T13:11:55.674448",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -9394,7 +9394,7 @@
       {
         "query": "(8:18 pm on 6 July, 2023) Caroline: Hey Mel! Long time no talk. Lots has been going on since then!",
         "response": "Melanie: Hey Caroline! Missed you. Anything new? Spill the beans!",
-        "timestamp": "2026-11-08T01:49:00.504637"
+        "timestamp": "2026-11-21T13:10:32.665812"
       }
     ],
     "keywords": [
@@ -9795,9 +9795,9 @@
       0.0338580459356308
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:50:40.984992",
-    "last_updated": "2026-11-08T01:50:40.984992",
-    "created_at": "2026-11-08T01:50:40.984992",
+    "last_accessed": "2026-11-21T13:11:56.835038",
+    "last_updated": "2026-11-21T13:11:56.835038",
+    "created_at": "2026-11-21T13:11:56.835038",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -9833,7 +9833,7 @@
       {
         "query": "(8:18 pm on 6 July, 2023) Caroline: Since our last chat, I've been looking into counseling or mental health work more. I'm passionate about helping people and making a positive impact. It's tough, but really rewarding too. Anything new happening with you?",
         "response": "Melanie: That's awesome, Caroline! Congrats on following your dreams. Yesterday I took the kids to the museum - it was so cool spending time with them and seeing their eyes light up!",
-        "timestamp": "2026-11-08T01:49:00.504660"
+        "timestamp": "2026-11-21T13:10:32.665830"
       }
     ],
     "keywords": [
@@ -10234,9 +10234,9 @@
       0.016894759610295296
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:50:43.444159",
-    "last_updated": "2026-11-08T01:50:43.444159",
-    "created_at": "2026-11-08T01:50:43.444159",
+    "last_accessed": "2026-11-21T13:11:58.952406",
+    "last_updated": "2026-11-21T13:11:58.952406",
+    "created_at": "2026-11-21T13:11:58.952406",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -10293,7 +10293,7 @@
       {
         "query": "(8:18 pm on 6 July, 2023) Caroline: Melanie, that's a great pic! That must have been awesome. What were they so stoked about?",
         "response": "Melanie: They were stoked for the dinosaur exhibit! They love learning about animals and the bones were so cool. It reminds me why I love being a mom.",
-        "timestamp": "2026-11-08T01:49:00.504665"
+        "timestamp": "2026-11-21T13:10:32.665834"
       }
     ],
     "keywords": [
@@ -10694,9 +10694,9 @@
       0.036497198045253754
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:50:44.846979",
-    "last_updated": "2026-11-08T01:50:44.846979",
-    "created_at": "2026-11-08T01:50:44.846979",
+    "last_accessed": "2026-11-21T13:12:00.141425",
+    "last_updated": "2026-11-21T13:12:00.141425",
+    "created_at": "2026-11-21T13:12:00.141425",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -10719,7 +10719,7 @@
       {
         "query": "(8:18 pm on 6 July, 2023) Caroline: Being a mom is awesome. I'm creating a library for when I have kids. I'm really looking forward to reading to them and opening up their minds.",
         "response": "Melanie: Sounds great! What kind of books you got in your library?",
-        "timestamp": "2026-11-08T01:49:05.783236"
+        "timestamp": "2026-11-21T13:10:37.134489"
       }
     ],
     "keywords": [
@@ -11120,9 +11120,9 @@
       0.03347054868936539
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:50:46.197685",
-    "last_updated": "2026-11-08T01:50:46.197685",
-    "created_at": "2026-11-08T01:50:46.197685",
+    "last_accessed": "2026-11-21T13:12:01.256577",
+    "last_updated": "2026-11-21T13:12:01.256577",
+    "created_at": "2026-11-21T13:12:01.256577",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -11146,7 +11146,7 @@
       {
         "query": "(8:18 pm on 6 July, 2023) Caroline: I've got lots of kids' books- classics, stories from different cultures, educational books, all of that. What's a favorite book you remember from your childhood?",
         "response": "Melanie: I loved reading \"Charlotte's Web\" as a kid. It was so cool seeing how friendship and compassion can make a difference.",
-        "timestamp": "2026-11-08T01:49:05.783257"
+        "timestamp": "2026-11-21T13:10:37.134504"
       }
     ],
     "keywords": [
@@ -11547,9 +11547,9 @@
       0.022565025836229324
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:51:52.464475",
-    "last_updated": "2026-11-08T01:51:52.464475",
-    "created_at": "2026-11-08T01:51:52.464475",
+    "last_accessed": "2026-11-21T13:12:56.515155",
+    "last_updated": "2026-11-21T13:12:56.515155",
+    "created_at": "2026-11-21T13:12:56.515155",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -11576,7 +11576,7 @@
       {
         "query": "(8:18 pm on 6 July, 2023) Caroline: Wow, that's great! It sure shows how important friendship and compassion are. It's made me appreciate how lucky I am to have my friends and family helping with my transition. They make all the difference. We even had a picnic last week!",
         "response": "Melanie: That's a gorgeous photo, Caroline! Wow, the love around you is awesome. How have your friends and fam been helping you out with your transition?",
-        "timestamp": "2026-11-08T01:49:05.783262"
+        "timestamp": "2026-11-21T13:10:37.134508"
       }
     ],
     "keywords": [
@@ -11977,9 +11977,9 @@
       0.013622359372675419
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:51:54.132366",
-    "last_updated": "2026-11-08T01:51:54.132366",
-    "created_at": "2026-11-08T01:51:54.132366",
+    "last_accessed": "2026-11-21T13:12:57.899562",
+    "last_updated": "2026-11-21T13:12:57.899562",
+    "created_at": "2026-11-21T13:12:57.899562",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -12028,7 +12028,7 @@
       {
         "query": "(8:18 pm on 6 July, 2023) Caroline: Thanks, Melanie! This support network has been amazing. They've been there for me every step of the way giving me love, guidance, and acceptance. I couldn't have done it without them.",
         "response": "Melanie: Wow, Caroline! It's great you have people to support you, that's really awesome!",
-        "timestamp": "2026-11-08T01:50:36.852136"
+        "timestamp": "2026-11-21T13:11:53.360102"
       }
     ],
     "keywords": [
@@ -12429,9 +12429,9 @@
       -0.0330936424434185
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:51:55.482728",
-    "last_updated": "2026-11-08T01:51:55.482728",
-    "created_at": "2026-11-08T01:51:55.482728",
+    "last_accessed": "2026-11-21T13:12:59.035512",
+    "last_updated": "2026-11-21T13:12:59.035512",
+    "created_at": "2026-11-21T13:12:59.035512",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -12480,7 +12480,7 @@
       {
         "query": "(8:18 pm on 6 July, 2023) Caroline: I'm so lucky to have such a great support system around me. Their love and encouragement has really helped me accept and grow into my true self. They've been instrumental in my transition.",
         "response": "Melanie: Glad you have support, Caroline! Unconditional love is so important. Here's a pic of my family camping at the beach. We love it, it brings us closer!",
-        "timestamp": "2026-11-08T01:50:36.852161"
+        "timestamp": "2026-11-21T13:11:53.360121"
       }
     ],
     "keywords": [
@@ -12881,9 +12881,9 @@
       0.023717327043414116
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:53:27.741209",
-    "last_updated": "2026-11-08T01:53:27.741209",
-    "created_at": "2026-11-08T01:53:27.741209",
+    "last_accessed": "2026-11-21T13:14:15.953443",
+    "last_updated": "2026-11-21T13:14:15.953443",
+    "created_at": "2026-11-21T13:14:15.953443",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -12938,7 +12938,7 @@
       {
         "query": "(4:33 pm on 12 July, 2023) Caroline: Hey Mel, great to chat with you again! So much has happened since we last spoke - I went to an LGBTQ conference two days ago and it was really special. I got the chance to meet and connect with people who've gone through similar journeys. It was such a welcoming environment and I felt totally accepted. I'm really thankful for this amazing community - it's shown me how important it is to fight for trans rights and spread awareness.",
         "response": "Melanie: Wow, Caroline, that sounds awesome! So glad you felt accepted and supported. Events like these are great for reminding us of how strong community can be!",
-        "timestamp": "2026-11-08T01:50:36.852166"
+        "timestamp": "2026-11-21T13:11:53.360126"
       }
     ],
     "keywords": [
@@ -13339,9 +13339,9 @@
       0.011416717432439327
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:53:29.305496",
-    "last_updated": "2026-11-08T01:53:29.305496",
-    "created_at": "2026-11-08T01:53:29.305496",
+    "last_accessed": "2026-11-21T13:14:17.251152",
+    "last_updated": "2026-11-21T13:14:17.251152",
+    "created_at": "2026-11-21T13:14:17.251152",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -13371,7 +13371,7 @@
       {
         "query": "(4:33 pm on 12 July, 2023) Caroline: Yeah, it's true! Having people who back you makes such a huge difference. It's great to see how far LGBTQ rights have come, but there's still plenty of progress to be made. I wanna help make a difference.",
         "response": "Melanie: Wow, Caroline. We've come so far, but there's more to do. Your drive to help is awesome! What's your plan to pitch in?",
-        "timestamp": "2026-11-08T01:50:41.961717"
+        "timestamp": "2026-11-21T13:11:57.697636"
       }
     ],
     "keywords": [
@@ -13772,9 +13772,9 @@
       0.0204940065741539
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:53:30.591167",
-    "last_updated": "2026-11-08T01:53:30.591167",
-    "created_at": "2026-11-08T01:53:30.591167",
+    "last_accessed": "2026-11-21T13:14:18.327237",
+    "last_updated": "2026-11-21T13:14:18.327237",
+    "created_at": "2026-11-21T13:14:18.327237",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -13803,7 +13803,7 @@
       {
         "query": "(4:33 pm on 12 July, 2023) Caroline: I struggled with mental health, and support I got was really helpful. It made me realize how important it is for others to have a support system. So, I started looking into counseling and mental health career options, so I could help other people on their own journeys like I was helped.",
         "response": "Melanie: Caroline, so glad you got the support! Your experience really brought you to where you need to be. You're gonna make a huge difference! This book I read last year reminds me to always pursue my dreams, just like you are doing!\ud83c\udf1f",
-        "timestamp": "2026-11-08T01:50:41.961745"
+        "timestamp": "2026-11-21T13:11:57.697658"
       }
     ],
     "keywords": [
@@ -14204,9 +14204,9 @@
       0.07632416486740112
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:55:23.736225",
-    "last_updated": "2026-11-08T01:55:23.736225",
-    "created_at": "2026-11-08T01:55:23.736225",
+    "last_accessed": "2026-11-21T13:15:52.696662",
+    "last_updated": "2026-11-21T13:15:52.696662",
+    "created_at": "2026-11-21T13:15:52.696662",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -14242,7 +14242,7 @@
       {
         "query": "(4:33 pm on 12 July, 2023) Caroline: Thanks so much, Mel! Seeing this pic just made me appreciate my love of reading even more. Books guide me, motivate me and help me discover who I am. They're a huge part of my journey, and this one's reminding me to keep going and never give up!",
         "response": "Melanie: Wow, Caroline! Books have such an awesome power! Which one has been your favorite guide?",
-        "timestamp": "2026-11-08T01:51:50.977412"
+        "timestamp": "2026-11-21T13:12:55.297549"
       }
     ],
     "keywords": [
@@ -14643,9 +14643,9 @@
       -0.007635270245373249
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:55:25.226836",
-    "last_updated": "2026-11-08T01:55:25.226836",
-    "created_at": "2026-11-08T01:55:25.226836",
+    "last_accessed": "2026-11-21T13:15:53.975369",
+    "last_updated": "2026-11-21T13:15:53.975369",
+    "created_at": "2026-11-21T13:15:53.975369",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -14686,7 +14686,7 @@
       {
         "query": "(4:33 pm on 12 July, 2023) Caroline: I loved \"Becoming Nicole\" by Amy Ellis Nutt. It's a real inspiring true story about a trans girl and her family. It made me feel connected and gave me a lot of hope for my own path. Highly recommend it for sure!",
         "response": "Melanie: That sounds awesome! What did you take away from it to use in your life?",
-        "timestamp": "2026-11-08T01:51:50.977435"
+        "timestamp": "2026-11-21T13:12:55.297567"
       }
     ],
     "keywords": [
@@ -15087,9 +15087,9 @@
       0.01268757414072752
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:56:25.365470",
-    "last_updated": "2026-11-08T01:56:25.365470",
-    "created_at": "2026-11-08T01:56:25.365470",
+    "last_accessed": "2026-11-21T13:16:43.958047",
+    "last_updated": "2026-11-21T13:16:43.958047",
+    "created_at": "2026-11-21T13:16:43.958047",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -15109,7 +15109,7 @@
       {
         "query": "(4:33 pm on 12 July, 2023) Caroline: It taught me self-acceptance and how to find support. It also showed me that tough times don't last - hope and love exist. Pets bring so much joy too, though.",
         "response": "Melanie: Caroline, those lessons are great - self-acceptance and finding support are key. Plus pets are awesome for joy and comfort, can't agree more!",
-        "timestamp": "2026-11-08T01:51:50.977440"
+        "timestamp": "2026-11-21T13:12:55.297571"
       }
     ],
     "keywords": [
@@ -15510,9 +15510,9 @@
       0.08570214360952377
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:56:26.859226",
-    "last_updated": "2026-11-08T01:56:26.859226",
-    "created_at": "2026-11-08T01:56:26.859226",
+    "last_accessed": "2026-11-21T13:16:45.214482",
+    "last_updated": "2026-11-21T13:16:45.214482",
+    "created_at": "2026-11-21T13:16:45.214482",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -15569,7 +15569,7 @@
       {
         "query": "(4:33 pm on 12 July, 2023) Caroline: That's so nice! What pet do you have?",
         "response": "Melanie: We've got a pup and a kitty. That's the dog, and here's our cat! They brighten up our day and always make us smile.",
-        "timestamp": "2026-11-08T01:53:26.214580"
+        "timestamp": "2026-11-21T13:14:14.748857"
       }
     ],
     "keywords": [
@@ -15970,9 +15970,9 @@
       0.1010340228676796
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:56:28.207344",
-    "last_updated": "2026-11-08T01:56:28.207344",
-    "created_at": "2026-11-08T01:56:28.207344",
+    "last_accessed": "2026-11-21T13:16:46.329790",
+    "last_updated": "2026-11-21T13:16:46.329790",
+    "created_at": "2026-11-21T13:16:46.329790",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -16024,7 +16024,7 @@
       {
         "query": "(4:33 pm on 12 July, 2023) Caroline: Ah, they're adorable! What are their names? Pets sure do bring so much joy to us!",
         "response": "Melanie: Luna and Oliver! They are so sweet and playful - they really liven up the house! Just got some new shoes, too!",
-        "timestamp": "2026-11-08T01:53:26.214606"
+        "timestamp": "2026-11-21T13:14:14.748876"
       }
     ],
     "keywords": [
@@ -16425,9 +16425,9 @@
       0.016607273370027542
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:58:11.529623",
-    "last_updated": "2026-11-08T01:58:11.529623",
-    "created_at": "2026-11-08T01:58:11.529623",
+    "last_accessed": "2026-11-21T13:18:12.549748",
+    "last_updated": "2026-11-21T13:18:12.549748",
+    "created_at": "2026-11-21T13:18:12.549748",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -16450,7 +16450,7 @@
       {
         "query": "(4:33 pm on 12 July, 2023) Caroline: Love that purple color! For walking or running?",
         "response": "Melanie: Thanks, Caroline! These are for running. Been running longer since our last chat - a great way to destress and clear my mind.",
-        "timestamp": "2026-11-08T01:53:26.214611"
+        "timestamp": "2026-11-21T13:14:14.748880"
       }
     ],
     "keywords": [
@@ -16851,9 +16851,9 @@
       0.021351594477891922
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:58:12.849978",
-    "last_updated": "2026-11-08T01:58:12.849978",
-    "created_at": "2026-11-08T01:58:12.849978",
+    "last_accessed": "2026-11-21T13:18:13.654317",
+    "last_updated": "2026-11-21T13:18:13.654317",
+    "created_at": "2026-11-21T13:18:13.654317",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -16891,7 +16891,7 @@
       {
         "query": "(4:33 pm on 12 July, 2023) Caroline: Wow! What got you into running?",
         "response": "Melanie: I've been running farther to de-stress, which has been great for my headspace.",
-        "timestamp": "2026-11-08T01:55:20.947539"
+        "timestamp": "2026-11-21T13:15:50.293526"
       }
     ],
     "keywords": [
@@ -17292,9 +17292,9 @@
       0.09369510412216187
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:58:14.088533",
-    "last_updated": "2026-11-08T01:58:14.088533",
-    "created_at": "2026-11-08T01:58:14.088533",
+    "last_accessed": "2026-11-21T13:18:14.691990",
+    "last_updated": "2026-11-21T13:18:14.691990",
+    "created_at": "2026-11-21T13:18:14.691990",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -17319,7 +17319,7 @@
       {
         "query": "(4:33 pm on 12 July, 2023) Caroline: Cool, Melanie! Running can really boost your mood. Keep it up!",
         "response": "Melanie: Thanks, Caroline! This has been great for my mental health. I'm gonna keep it up.",
-        "timestamp": "2026-11-08T01:55:20.947563"
+        "timestamp": "2026-11-21T13:15:50.293545"
       }
     ],
     "keywords": [
@@ -17720,9 +17720,9 @@
       0.06764454394578934
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:59:44.522643",
-    "last_updated": "2026-11-08T01:59:44.522643",
-    "created_at": "2026-11-08T01:59:44.522643",
+    "last_accessed": "2026-11-21T13:19:29.980505",
+    "last_updated": "2026-11-21T13:19:29.980505",
+    "created_at": "2026-11-21T13:19:29.980505",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -17764,7 +17764,7 @@
       {
         "query": "(4:33 pm on 12 July, 2023) Caroline: Awesome, Melanie! Mental health's a priority, so make sure you take care of yourself.",
         "response": "Melanie: Caroline, thanks! Mental health is important to me, and it's made such an improvement!",
-        "timestamp": "2026-11-08T01:55:20.947568"
+        "timestamp": "2026-11-21T13:15:50.293548"
       }
     ],
     "keywords": [
@@ -18165,9 +18165,9 @@
       0.05787035822868347
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:59:45.828874",
-    "last_updated": "2026-11-08T01:59:45.828874",
-    "created_at": "2026-11-08T01:59:45.828874",
+    "last_accessed": "2026-11-21T13:19:31.084627",
+    "last_updated": "2026-11-21T13:19:31.084627",
+    "created_at": "2026-11-21T13:19:31.084627",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -18207,7 +18207,7 @@
       {
         "query": "(4:33 pm on 12 July, 2023) Caroline: Glad it helped ya, Melanie!",
         "response": "",
-        "timestamp": "2026-11-08T01:56:23.549454"
+        "timestamp": "2026-11-21T13:16:42.438430"
       }
     ],
     "keywords": [
@@ -18608,9 +18608,9 @@
       0.018204225227236748
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T01:59:47.005118",
-    "last_updated": "2026-11-08T01:59:47.005118",
-    "created_at": "2026-11-08T01:59:47.005118",
+    "last_accessed": "2026-11-21T13:19:32.088526",
+    "last_updated": "2026-11-21T13:19:32.088526",
+    "created_at": "2026-11-21T13:19:32.088526",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -18642,7 +18642,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: Hey Mel, what's up? Been a busy week since we talked.",
         "response": "Melanie: Hey Caroline, it's been super busy here. So much since we talked! Last Fri I finally took my kids to a pottery workshop. We all made our own pots, it was fun and therapeutic!",
-        "timestamp": "2026-11-08T01:56:23.549478"
+        "timestamp": "2026-11-21T13:16:42.438449"
       }
     ],
     "keywords": [
@@ -19043,9 +19043,9 @@
       0.00022227792942430824
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:01:31.835984",
-    "last_updated": "2026-11-08T02:01:31.835984",
-    "created_at": "2026-11-08T02:01:31.835984",
+    "last_accessed": "2026-11-21T13:20:59.282386",
+    "last_updated": "2026-11-21T13:20:59.282386",
+    "created_at": "2026-11-21T13:20:59.282386",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -19084,7 +19084,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: Wow, Mel! Sounds like you and the kids had a blast. How'd they like it?",
         "response": "Melanie: The kids loved it! They were so excited to get their hands dirty and make something with clay. It was special to watch their creativity and imagination come to life, they made this!",
-        "timestamp": "2026-11-08T01:56:23.549482"
+        "timestamp": "2026-11-21T13:16:42.438454"
       }
     ],
     "keywords": [
@@ -19485,9 +19485,9 @@
       0.06175246089696884
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:01:33.446906",
-    "last_updated": "2026-11-08T02:01:33.446906",
-    "created_at": "2026-11-08T02:01:33.446906",
+    "last_accessed": "2026-11-21T13:21:00.631999",
+    "last_updated": "2026-11-21T13:21:00.631999",
+    "created_at": "2026-11-21T13:21:00.631999",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -19531,7 +19531,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: Aww, that's so sweet! That cup is so cute. It's awesome to see how kids show their personalities through art. What other creative projects do you do with them, besides pottery?",
         "response": "Melanie: We love painting together lately, especially nature-inspired ones. Here's our latest work from last weekend.",
-        "timestamp": "2026-11-08T01:58:10.240699"
+        "timestamp": "2026-11-21T13:18:11.452706"
       }
     ],
     "keywords": [
@@ -19932,9 +19932,9 @@
       0.024518240243196487
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:01:34.773138",
-    "last_updated": "2026-11-08T02:01:34.773138",
-    "created_at": "2026-11-08T02:01:34.773138",
+    "last_accessed": "2026-11-21T13:21:01.739991",
+    "last_updated": "2026-11-21T13:21:01.739991",
+    "created_at": "2026-11-21T13:21:01.739991",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -19963,7 +19963,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: Wow Mel, that painting's amazing! The colors are so bold and it really highlights the beauty of nature. Y'all work on it together?",
         "response": "Melanie: Thanks, Caroline! We both helped with the painting - it was great bonding over it and chatting about nature. We found these lovely flowers. Appreciating the small things in life, too.",
-        "timestamp": "2026-11-08T01:58:10.240725"
+        "timestamp": "2026-11-21T13:18:11.452723"
       }
     ],
     "keywords": [
@@ -20364,9 +20364,9 @@
       0.02965543046593666
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:03:21.074695",
-    "last_updated": "2026-11-08T02:03:21.074695",
-    "created_at": "2026-11-08T02:03:21.074695",
+    "last_accessed": "2026-11-21T13:22:30.508400",
+    "last_updated": "2026-11-21T13:22:30.508400",
+    "created_at": "2026-11-21T13:22:30.508400",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -20408,7 +20408,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: That photo is stunning! So glad you bonded over our love of nature. Last Friday I went to a council meeting for adoption. It was inspiring and emotional - so many people wanted to create loving homes for children in need. It made me even more determined to adopt.",
         "response": "Melanie: Wow, Caroline, way to go! Your future fam will get a kick out of having you. What do you think of these?",
-        "timestamp": "2026-11-08T01:58:10.240734"
+        "timestamp": "2026-11-21T13:18:11.452727"
       }
     ],
     "keywords": [
@@ -20809,9 +20809,9 @@
       0.026944851502776146
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:03:22.692182",
-    "last_updated": "2026-11-08T02:03:22.692182",
-    "created_at": "2026-11-08T02:03:22.692182",
+    "last_accessed": "2026-11-21T13:22:31.868272",
+    "last_updated": "2026-11-21T13:22:31.868272",
+    "created_at": "2026-11-21T13:22:31.868272",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -20870,7 +20870,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: Thanks Melanie - love the blue vase in the pic! Blue's my fave, it makes me feel relaxed. Sunflowers mean warmth and happiness, right? While roses stand for love and beauty? That's neat. What do flowers mean to you?",
         "response": "Melanie: Flowers bring joy. They represent growth, beauty and reminding us to appreciate the small moments. They were an important part of my wedding decor and always remind me of that day.",
-        "timestamp": "2026-11-08T01:59:43.191330"
+        "timestamp": "2026-11-21T13:19:28.870977"
       }
     ],
     "keywords": [
@@ -21271,9 +21271,9 @@
       -0.002843641908839345
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:03:24.009330",
-    "last_updated": "2026-11-08T02:03:24.009330",
-    "created_at": "2026-11-08T02:03:24.009330",
+    "last_accessed": "2026-11-21T13:22:32.973653",
+    "last_updated": "2026-11-21T13:22:32.973653",
+    "created_at": "2026-11-21T13:22:32.973653",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -21296,7 +21296,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: It must have been special at your wedding. I wish I had known you back then!",
         "response": "Melanie: It was amazing, Caroline. The day was full of love and joy. Everyone we love was there to celebrate us - it was really special.",
-        "timestamp": "2026-11-08T01:59:43.191353"
+        "timestamp": "2026-11-21T13:19:28.870995"
       }
     ],
     "keywords": [
@@ -21697,9 +21697,9 @@
       -0.011725197546184063
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:05:15.541920",
-    "last_updated": "2026-11-08T02:05:15.541920",
-    "created_at": "2026-11-08T02:05:15.541920",
+    "last_accessed": "2026-11-21T13:24:05.937194",
+    "last_updated": "2026-11-21T13:24:05.937194",
+    "created_at": "2026-11-21T13:24:05.937194",
     "analyzed": true,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -21751,7 +21751,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: Wow, what a great day! Glad everyone could make it. What was your favorite part?",
         "response": "Melanie: Marrying my partner and promising to be together forever was the best part.",
-        "timestamp": "2026-11-08T01:59:43.191358"
+        "timestamp": "2026-11-21T13:19:28.871000"
       }
     ],
     "keywords": [
@@ -22152,9 +22152,9 @@
       0.0008083057473413646
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:05:17.303707",
-    "last_updated": "2026-11-08T02:05:17.303707",
-    "created_at": "2026-11-08T02:05:17.303707",
+    "last_accessed": "2026-11-21T13:24:07.444440",
+    "last_updated": "2026-11-21T13:24:07.444440",
+    "created_at": "2026-11-21T13:24:07.444440",
     "analyzed": true,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -22196,7 +22196,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: Wow, nice pic! You both looked amazing. One special memory for me was this pride parade I went to a few weeks ago.",
         "response": "Melanie: Wow, looks awesome! Did you join in?",
-        "timestamp": "2026-11-08T02:01:30.398254"
+        "timestamp": "2026-11-21T13:20:58.092085"
       }
     ],
     "keywords": [
@@ -22597,9 +22597,9 @@
       -0.021521029993891716
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:05:18.726535",
-    "last_updated": "2026-11-08T02:05:18.726535",
-    "created_at": "2026-11-08T02:05:18.726535",
+    "last_accessed": "2026-11-21T13:24:08.640846",
+    "last_updated": "2026-11-21T13:24:08.640846",
+    "created_at": "2026-11-21T13:24:08.640846",
     "analyzed": true,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -22627,7 +22627,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: Yes, I did. It was amazing! I felt so accepted and happy, just being around people who accepted and celebrated me. It's definitely a top memory.",
         "response": "Melanie: Wow, what an experience! How did it make you feel?",
-        "timestamp": "2026-11-08T02:01:30.398279"
+        "timestamp": "2026-11-21T13:20:58.092103"
       }
     ],
     "keywords": [
@@ -23028,9 +23028,9 @@
       0.029671670868992805
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:06:02.726130",
-    "last_updated": "2026-11-08T02:06:02.726130",
-    "created_at": "2026-11-08T02:06:02.726130",
+    "last_accessed": "2026-11-21T13:24:45.629934",
+    "last_updated": "2026-11-21T13:24:45.629934",
+    "created_at": "2026-11-21T13:24:45.629934",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -23080,7 +23080,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: I felt so proud and grateful - the vibes were amazing and it was comforting to know I'm not alone and have a great community around me.",
         "response": "Melanie: Wow, Caroline! That's huge! How did it feel to be around so much love and acceptance?",
-        "timestamp": "2026-11-08T02:01:30.398284"
+        "timestamp": "2026-11-21T13:20:58.092108"
       }
     ],
     "keywords": [
@@ -23481,9 +23481,9 @@
       -0.04662878438830376
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:06:04.124449",
-    "last_updated": "2026-11-08T02:06:04.124449",
-    "created_at": "2026-11-08T02:06:04.124449",
+    "last_accessed": "2026-11-21T13:24:46.853634",
+    "last_updated": "2026-11-21T13:24:46.853634",
+    "created_at": "2026-11-21T13:24:46.853634",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -23545,7 +23545,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: It was awesome, Melanie! Being around people who embrace and back me up is beyond words. It really inspired me.",
         "response": "Melanie: Wow, that sounds awesome! Your friends and community really have your back. What's been the best part of it?",
-        "timestamp": "2026-11-08T02:03:19.567549"
+        "timestamp": "2026-11-21T13:22:29.241440"
       }
     ],
     "keywords": [
@@ -23946,9 +23946,9 @@
       0.010066167451441288
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:06:05.697441",
-    "last_updated": "2026-11-08T02:06:05.697441",
-    "created_at": "2026-11-08T02:06:05.697441",
+    "last_accessed": "2026-11-21T13:24:48.177995",
+    "last_updated": "2026-11-21T13:24:48.177995",
+    "created_at": "2026-11-21T13:24:48.177995",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -23997,7 +23997,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: Realizing I can be me without fear and having the courage to transition was the best part. It's so freeing to express myself authentically and have people back me up.",
         "response": "Melanie: That's awesome, Caro! You've found the courage to be yourself - that's important for our mental health and finding peace.",
-        "timestamp": "2026-11-08T02:03:19.567571"
+        "timestamp": "2026-11-21T13:22:29.241458"
       }
     ],
     "keywords": [
@@ -24398,9 +24398,9 @@
       -0.03283647447824478
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:07:35.990919",
-    "last_updated": "2026-11-08T02:07:35.990919",
-    "created_at": "2026-11-08T02:07:35.990919",
+    "last_accessed": "2026-11-21T13:26:04.212378",
+    "last_updated": "2026-11-21T13:26:04.212378",
+    "created_at": "2026-11-21T13:26:04.212378",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -24454,7 +24454,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: Thanks, Melanie! Been a long road, but I'm proud of how far I've come. How're you doing finding peace?",
         "response": "Melanie: I'm getting there, Caroline. Creativity and family keep me at peace.",
-        "timestamp": "2026-11-08T02:03:19.567576"
+        "timestamp": "2026-11-21T13:22:29.241462"
       }
     ],
     "keywords": [
@@ -24855,9 +24855,9 @@
       0.04424469918012619
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:07:37.248727",
-    "last_updated": "2026-11-08T02:07:37.248727",
-    "created_at": "2026-11-08T02:07:37.248727",
+    "last_accessed": "2026-11-21T13:26:05.293477",
+    "last_updated": "2026-11-21T13:26:05.293477",
+    "created_at": "2026-11-21T13:26:05.293477",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -24918,7 +24918,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: That's awesome, Melanie! How have your family been supportive during your move?",
         "response": "Melanie: My fam's been awesome - they helped out and showed lots of love and support.",
-        "timestamp": "2026-11-08T02:05:14.187508"
+        "timestamp": "2026-11-21T13:24:04.774409"
       }
     ],
     "keywords": [
@@ -25319,9 +25319,9 @@
       0.017153877764940262
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:07:38.483644",
-    "last_updated": "2026-11-08T02:07:38.483644",
-    "created_at": "2026-11-08T02:07:38.483644",
+    "last_accessed": "2026-11-21T13:26:06.367343",
+    "last_updated": "2026-11-21T13:26:06.367343",
+    "created_at": "2026-11-21T13:26:06.367343",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -25375,7 +25375,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: Wow, Mel, family love and support is the best!",
         "response": "Melanie: Yeah, Caroline, my family's been great - their love and support really helped me through tough times. It's awesome! We even went on another camping trip in the forest.",
-        "timestamp": "2026-11-08T02:05:14.187547"
+        "timestamp": "2026-11-21T13:24:04.774428"
       }
     ],
     "keywords": [
@@ -25776,9 +25776,9 @@
       0.007706806063652039
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:09:29.998023",
-    "last_updated": "2026-11-08T02:09:29.998023",
-    "created_at": "2026-11-08T02:09:29.998023",
+    "last_accessed": "2026-11-21T13:27:39.867300",
+    "last_updated": "2026-11-21T13:27:39.867300",
+    "created_at": "2026-11-21T13:27:39.867300",
     "analyzed": true,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -25821,7 +25821,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: Awesome, Mel! Family support's huge. What else do you guys like doing together?",
         "response": "Melanie: We enjoy hiking in the mountains and exploring forests. It's a cool way to connect with nature and each other.",
-        "timestamp": "2026-11-08T02:05:14.187552"
+        "timestamp": "2026-11-21T13:24:04.774433"
       }
     ],
     "keywords": [
@@ -26222,9 +26222,9 @@
       -0.013945188373327255
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:09:31.347450",
-    "last_updated": "2026-11-08T02:09:31.347450",
-    "created_at": "2026-11-08T02:09:31.347450",
+    "last_accessed": "2026-11-21T13:27:41.003583",
+    "last_updated": "2026-11-21T13:27:41.003583",
+    "created_at": "2026-11-21T13:27:41.003583",
     "analyzed": true,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -26261,7 +26261,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: Wow, Mel, that sounds awesome! Exploring nature and family time is so special.",
         "response": "Melanie: Yeah, Caroline, they're some of my fave memories. It brings us together and brings us happiness. Glad you're here to share in it.",
-        "timestamp": "2026-11-08T02:06:01.421687"
+        "timestamp": "2026-11-21T13:24:44.494795"
       }
     ],
     "keywords": [
@@ -26662,9 +26662,9 @@
       -0.017861325293779373
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:09:32.848084",
-    "last_updated": "2026-11-08T02:09:32.848084",
-    "created_at": "2026-11-08T02:09:32.848084",
+    "last_accessed": "2026-11-21T13:27:42.265853",
+    "last_updated": "2026-11-21T13:27:42.265853",
+    "created_at": "2026-11-21T13:27:42.265853",
     "analyzed": true,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -26714,7 +26714,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: Thanks, Melanie! Really glad to have you as a friend to share my journey. You're awesome!",
         "response": "Melanie: Thanks, Caroline! Appreciate your friendship. It's great to have a supporter!",
-        "timestamp": "2026-11-08T02:06:01.421716"
+        "timestamp": "2026-11-21T13:24:44.494816"
       }
     ],
     "keywords": [
@@ -27115,9 +27115,9 @@
       -0.005041659809648991
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:10:33.451292",
-    "last_updated": "2026-11-08T02:10:33.451292",
-    "created_at": "2026-11-08T02:10:33.451292",
+    "last_accessed": "2026-11-21T13:28:32.741407",
+    "last_updated": "2026-11-21T13:28:32.741407",
+    "created_at": "2026-11-21T13:28:32.741407",
     "analyzed": true,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -27175,7 +27175,7 @@
       {
         "query": "(1:51 pm on 15 July, 2023) Caroline: No worries, Mel! Your friendship means so much to me. Enjoy your day!",
         "response": "",
-        "timestamp": "2026-11-08T02:06:01.421721"
+        "timestamp": "2026-11-21T13:24:44.494820"
       }
     ],
     "keywords": [
@@ -27576,9 +27576,9 @@
       0.002771092811599374
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:10:34.716103",
-    "last_updated": "2026-11-08T02:10:34.716103",
-    "created_at": "2026-11-08T02:10:34.716103",
+    "last_accessed": "2026-11-21T13:28:33.809516",
+    "last_updated": "2026-11-21T13:28:33.809516",
+    "created_at": "2026-11-21T13:28:33.809516",
     "analyzed": true,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -27626,7 +27626,7 @@
       {
         "query": "",
         "response": "Melanie: Hey Caroline, hope all's good! I had a quiet weekend after we went camping with my fam two weekends ago. It was great to unplug and hang with the kids. What've you been up to? Anything fun over the weekend?",
-        "timestamp": "2026-11-08T02:07:34.578192"
+        "timestamp": "2026-11-21T13:26:02.957095"
       }
     ],
     "keywords": [
@@ -28027,9 +28027,9 @@
       -0.005168374627828598
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:10:36.031595",
-    "last_updated": "2026-11-08T02:10:36.031595",
-    "created_at": "2026-11-08T02:10:36.031595",
+    "last_accessed": "2026-11-21T13:28:34.905106",
+    "last_updated": "2026-11-21T13:28:34.905106",
+    "created_at": "2026-11-21T13:28:34.905106",
     "analyzed": true,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -28059,7 +28059,7 @@
       {
         "query": "(2:31 pm on 17 July, 2023) Caroline: Hey Melanie! That sounds great! Last weekend I joined a mentorship program for LGBTQ youth - it's really rewarding to help the community.",
         "response": "Melanie: Wow, Caroline! It's great that you're helping out. How's it going? Got any cool experiences you can share?",
-        "timestamp": "2026-11-08T02:07:34.578217"
+        "timestamp": "2026-11-21T13:26:02.957114"
       }
     ],
     "keywords": [
@@ -28460,9 +28460,9 @@
       -0.02965269424021244
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:11:36.861380",
-    "last_updated": "2026-11-08T02:11:36.861380",
-    "created_at": "2026-11-08T02:11:36.861380",
+    "last_accessed": "2026-11-21T13:29:25.137457",
+    "last_updated": "2026-11-21T13:29:25.137457",
+    "created_at": "2026-11-21T13:29:25.137457",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -28499,7 +28499,7 @@
       {
         "query": "(2:31 pm on 17 July, 2023) Caroline: The mentoring is going great! I've met some amazing young folks and supported them along the way. It's inspiring to see how resilient and strong they are.",
         "response": "Melanie: Wow, Caroline, that sounds super rewarding! Young people's resilience is amazing. Care to share some stories?",
-        "timestamp": "2026-11-08T02:07:34.578221"
+        "timestamp": "2026-11-21T13:26:02.957119"
       }
     ],
     "keywords": [
@@ -28900,9 +28900,9 @@
       0.02931954897940159
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:11:38.066227",
-    "last_updated": "2026-11-08T02:11:38.066227",
-    "created_at": "2026-11-08T02:11:38.066227",
+    "last_accessed": "2026-11-21T13:29:26.147142",
+    "last_updated": "2026-11-21T13:29:26.147142",
+    "created_at": "2026-11-21T13:29:26.147142",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -28946,7 +28946,7 @@
       {
         "query": "(2:31 pm on 17 July, 2023) Caroline: I mentor a transgender teen just like me. We've been working on building up confidence and finding positive strategies, and it's really been paying off! We had a great time at the LGBT pride event last month.",
         "response": "Melanie: Caroline, awesome news that you two are getting along! What was it like for you both? Care to fill me in?",
-        "timestamp": "2026-11-08T02:09:28.634357"
+        "timestamp": "2026-11-21T13:27:38.725029"
       }
     ],
     "keywords": [
@@ -29347,9 +29347,9 @@
       -0.03637219965457916
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:11:39.426403",
-    "last_updated": "2026-11-08T02:11:39.426403",
-    "created_at": "2026-11-08T02:11:39.426403",
+    "last_accessed": "2026-11-21T13:29:27.319579",
+    "last_updated": "2026-11-21T13:29:27.319579",
+    "created_at": "2026-11-21T13:29:27.319579",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -29388,7 +29388,7 @@
       {
         "query": "(2:31 pm on 17 July, 2023) Caroline: The pride event was awesome! It was so encouraging to be surrounded by so much love and acceptance.",
         "response": "Melanie: Wow! What's the best part you remember from it?",
-        "timestamp": "2026-11-08T02:09:28.634384"
+        "timestamp": "2026-11-21T13:27:38.725056"
       }
     ],
     "keywords": [
@@ -29789,9 +29789,9 @@
       -0.006361124571412802
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:12:34.142460",
-    "last_updated": "2026-11-08T02:12:34.142460",
-    "created_at": "2026-11-08T02:12:34.142460",
+    "last_accessed": "2026-11-21T13:30:12.576736",
+    "last_updated": "2026-11-21T13:30:12.576736",
+    "created_at": "2026-11-21T13:30:12.576736",
     "analyzed": true,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -29851,7 +29851,7 @@
       {
         "query": "(2:31 pm on 17 July, 2023) Caroline: Seeing my mentee's face light up when they saw the support was the best! Such a special moment.",
         "response": "Melanie: Wow, Caroline! They must have felt so appreciated. It's awesome to see the difference we can make in each other's lives. Any other exciting LGBTQ advocacy stuff coming up?",
-        "timestamp": "2026-11-08T02:09:28.634389"
+        "timestamp": "2026-11-21T13:27:38.725061"
       }
     ],
     "keywords": [
@@ -30252,9 +30252,9 @@
       -0.0022530483547598124
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:12:35.626187",
-    "last_updated": "2026-11-08T02:12:35.626187",
-    "created_at": "2026-11-08T02:12:35.626187",
+    "last_accessed": "2026-11-21T13:30:13.847792",
+    "last_updated": "2026-11-21T13:30:13.847792",
+    "created_at": "2026-11-21T13:30:13.847792",
     "analyzed": true,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -30304,12 +30304,12 @@
       {
         "query": "(2:31 pm on 17 July, 2023) Caroline: Yay! Next month I'm having an LGBTQ art show with my paintings - can't wait!",
         "response": "Melanie: Wow, Caroline, that sounds awesome! Can't wait to see your art - got any previews?",
-        "timestamp": "2026-11-08T02:10:32.230627"
+        "timestamp": "2026-11-21T13:28:31.722011"
       },
       {
         "query": "(1:33 pm on 25 August, 2023) Caroline: I'm putting together an LGBTQ art show next month and I'm gonna show my paintings. Super stoked!",
         "response": "Melanie: Wow, Caroline, that's awesome! Can't wait to see your show - the LGBTQ community needs more platforms like this!",
-        "timestamp": "2026-11-08T02:32:59.440754"
+        "timestamp": "2026-11-21T13:47:16.743730"
       }
     ],
     "keywords": [
@@ -30711,9 +30711,9 @@
       0.002309087198227644
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:12:37.113911",
-    "last_updated": "2026-11-08T02:34:04.208041",
-    "created_at": "2026-11-08T02:12:37.113911",
+    "last_accessed": "2026-11-21T13:30:15.085270",
+    "last_updated": "2026-11-21T13:48:11.379291",
+    "created_at": "2026-11-21T13:30:15.085270",
     "analyzed": true,
     "heat_score": 2.0,
     "related_node_ids": [
@@ -30748,7 +30748,7 @@
       {
         "query": "(2:31 pm on 17 July, 2023) Caroline: Check out my painting for the art show! Hope you like it.",
         "response": "Melanie: Wow, Caroline, that painting is awesome! Those colors are so vivid and the whole thing looks really unified. What inspired you?",
-        "timestamp": "2026-11-08T02:10:32.230650"
+        "timestamp": "2026-11-21T13:28:31.722028"
       }
     ],
     "keywords": [
@@ -31149,9 +31149,9 @@
       0.04471583291888237
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:13:23.326879",
-    "last_updated": "2026-11-08T02:13:23.326879",
-    "created_at": "2026-11-08T02:13:23.326879",
+    "last_accessed": "2026-11-21T13:30:53.746687",
+    "last_updated": "2026-11-21T13:30:53.746687",
+    "created_at": "2026-11-21T13:30:53.746687",
     "analyzed": true,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -31185,7 +31185,7 @@
       {
         "query": "(2:31 pm on 17 July, 2023) Caroline: Thanks, Melanie! I painted this after I visited a LGBTQ center. I wanted to capture everyone's unity and strength.",
         "response": "Melanie: Wow, Caroline! It really conveys unity and strength - such a gorgeous piece! My kids and I just finished another painting like our last one.",
-        "timestamp": "2026-11-08T02:10:32.230654"
+        "timestamp": "2026-11-21T13:28:31.722033"
       }
     ],
     "keywords": [
@@ -31586,9 +31586,9 @@
       -0.02052227221429348
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:13:25.086279",
-    "last_updated": "2026-11-08T02:13:25.086279",
-    "created_at": "2026-11-08T02:13:25.086279",
+    "last_accessed": "2026-11-21T13:30:55.219180",
+    "last_updated": "2026-11-21T13:30:55.219180",
+    "created_at": "2026-11-21T13:30:55.219180",
     "analyzed": true,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -31651,7 +31651,7 @@
       {
         "query": "(8:56 pm on 20 July, 2023) Caroline: Hey Melanie! Just wanted to say hi!",
         "response": "Melanie: Hey Caroline! Good to talk to you again. What's up? Anything new since last time?",
-        "timestamp": "2026-11-08T02:11:35.315619"
+        "timestamp": "2026-11-21T13:29:23.831760"
       }
     ],
     "keywords": [
@@ -32052,9 +32052,9 @@
       0.0036066577304154634
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:13:26.440716",
-    "last_updated": "2026-11-08T02:13:26.440716",
-    "created_at": "2026-11-08T02:13:26.440716",
+    "last_accessed": "2026-11-21T13:30:56.355226",
+    "last_updated": "2026-11-21T13:30:56.355226",
+    "created_at": "2026-11-21T13:30:56.355226",
     "analyzed": true,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -32072,7 +32072,7 @@
       {
         "query": "(8:56 pm on 20 July, 2023) Caroline: Hey Mel! A lot's happened since we last chatted - I just joined a new LGBTQ activist group last Tues. I'm meeting so many cool people who are as passionate as I am about rights and community support. I'm giving my voice and making a real difference, plus it's fulfilling in so many ways. It's just great, you know?",
         "response": "Melanie: That's awesome, Caroline! Glad to hear you found a great group where you can have an impact. Bet it feels great to be able to speak your truth and stand up for what's right. Want to tell me a bit more about it?",
-        "timestamp": "2026-11-08T02:11:35.315639"
+        "timestamp": "2026-11-21T13:29:23.831777"
       }
     ],
     "keywords": [
@@ -32473,9 +32473,9 @@
       -0.012422598898410797
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:14:49.970046",
-    "last_updated": "2026-11-08T02:14:49.970046",
-    "created_at": "2026-11-08T02:14:49.970046",
+    "last_accessed": "2026-11-21T13:32:05.613483",
+    "last_updated": "2026-11-21T13:32:05.613483",
+    "created_at": "2026-11-21T13:32:05.613483",
     "analyzed": true,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -32512,7 +32512,7 @@
       {
         "query": "(8:56 pm on 20 July, 2023) Caroline: Thanks, Melanie! It's awesome to have our own platform to be ourselves and support others' rights. Our group, 'Connected LGBTQ Activists', is made of all kinds of people investing in positive changes. We have regular meetings, plan events and campaigns, to get together and support each other.",
         "response": "Melanie: Wow, Caroline, your group sounds awesome! Supporting each other and making good things happen - that's so inspiring! Have you been part of any events or campaigns lately?",
-        "timestamp": "2026-11-08T02:11:35.315823"
+        "timestamp": "2026-11-21T13:29:23.831927"
       }
     ],
     "keywords": [
@@ -32913,9 +32913,9 @@
       -0.03699428588151932
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:14:51.409940",
-    "last_updated": "2026-11-08T02:14:51.409940",
-    "created_at": "2026-11-08T02:14:51.409940",
+    "last_accessed": "2026-11-21T13:32:06.837939",
+    "last_updated": "2026-11-21T13:32:06.837939",
+    "created_at": "2026-11-21T13:32:06.837939",
     "analyzed": true,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -32949,7 +32949,7 @@
       {
         "query": "(8:56 pm on 20 July, 2023) Caroline: Last weekend our city held a pride parade! So many people marched through the streets waving flags, holding signs and celebrating love and diversity. I missed it but it was a powerful reminder that we are not alone in this fight for equality and inclusivity. Change is possible!",
         "response": "Melanie: Wow, fantastic, Caroline! Bet the atmosphere was incredible. Oh yeah, we went to the beach recently. It was awesome! The kids had such a blast.",
-        "timestamp": "2026-11-08T02:12:32.743448"
+        "timestamp": "2026-11-21T13:30:11.384672"
       }
     ],
     "keywords": [
@@ -33350,9 +33350,9 @@
       -0.020040953531861305
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:14:52.782451",
-    "last_updated": "2026-11-08T02:14:52.782451",
-    "created_at": "2026-11-08T02:14:52.782451",
+    "last_accessed": "2026-11-21T13:32:08.002979",
+    "last_updated": "2026-11-21T13:32:08.002979",
+    "created_at": "2026-11-21T13:32:08.002979",
     "analyzed": true,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -33383,7 +33383,7 @@
       {
         "query": "(6:55 pm on 20 October, 2023) Caroline: Glad you got some R&R after the drive. Nature sure seems to refresh us, huh?",
         "response": "Melanie: Absolutely! It really helps me reset and recharge. I love camping trips with my fam, 'cause nature brings such peace and serenity.",
-        "timestamp": "2026-11-08T02:43:09.268435"
+        "timestamp": "2026-11-21T13:55:49.019090"
       }
     ],
     "keywords": [
@@ -33784,9 +33784,9 @@
       -0.009132260456681252
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:45:17.380429",
-    "last_updated": "2026-11-08T02:45:17.380429",
-    "created_at": "2026-11-08T02:45:17.380429",
+    "last_accessed": "2026-11-21T13:57:36.438482",
+    "last_updated": "2026-11-21T13:57:36.438482",
+    "created_at": "2026-11-21T13:57:36.438482",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -33842,7 +33842,7 @@
       {
         "query": "(6:55 pm on 20 October, 2023) Caroline: Wow, that's awesome! What do you love most about camping with your fam?",
         "response": "Melanie: It's a chance to be present and together. We bond over stories, campfires and nature. It's so peaceful waking up to the sound of birds and the smell of fresh air - it always refreshes my soul.",
-        "timestamp": "2026-11-08T02:43:09.268463"
+        "timestamp": "2026-11-21T13:55:49.019108"
       }
     ],
     "keywords": [
@@ -34243,9 +34243,9 @@
       -0.014022691175341606
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:45:23.081938",
-    "last_updated": "2026-11-08T02:45:23.081938",
-    "created_at": "2026-11-08T02:45:23.081938",
+    "last_accessed": "2026-11-21T13:57:41.288790",
+    "last_updated": "2026-11-21T13:57:41.288790",
+    "created_at": "2026-11-21T13:57:41.288790",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -34289,7 +34289,7 @@
       {
         "query": "(6:55 pm on 20 October, 2023) Caroline: That's so peaceful and calming, Melanie! I can picture waking up to nature. It's great that you get to spend quality, tranquil time with your family.",
         "response": "Melanie: Thanks, Caroline! This is a great time. Nature and quality time, can't beat it!",
-        "timestamp": "2026-11-08T02:43:09.268469"
+        "timestamp": "2026-11-21T13:55:49.019113"
       }
     ],
     "keywords": [
@@ -34690,9 +34690,9 @@
       0.02169768325984478
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:45:24.478584",
-    "last_updated": "2026-11-08T02:45:24.478584",
-    "created_at": "2026-11-08T02:45:24.478584",
+    "last_accessed": "2026-11-21T13:57:42.461143",
+    "last_updated": "2026-11-21T13:57:42.461143",
+    "created_at": "2026-11-21T13:57:42.461143",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [
@@ -34747,7 +34747,7 @@
       {
         "query": "(6:55 pm on 20 October, 2023) Caroline: Yeah totally! They're priceless. Lucky you!",
         "response": "",
-        "timestamp": "2026-11-08T02:44:10.041663"
+        "timestamp": "2026-11-21T13:56:40.164100"
       }
     ],
     "keywords": [
@@ -35148,9 +35148,9 @@
       0.030376678332686424
     ],
     "retrieval_count": 0,
-    "last_accessed": "2026-11-08T02:45:26.011047",
-    "last_updated": "2026-11-08T02:45:26.011047",
-    "created_at": "2026-11-08T02:45:26.011047",
+    "last_accessed": "2026-11-21T13:57:43.795795",
+    "last_updated": "2026-11-21T13:57:43.795795",
+    "created_at": "2026-11-21T13:57:43.795795",
     "analyzed": false,
     "heat_score": 1.5,
     "related_node_ids": [

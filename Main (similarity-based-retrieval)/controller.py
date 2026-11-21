@@ -256,6 +256,20 @@ def answer(question, wm, em, sm):
 # one conversation: build memory, then answer its questions
 # ====================================================================
 
+def count_characters(conversation):
+    # total characters of the raw dialogue text in one locomo conversation:
+    # the "text" of every turn in every session. Speaker names, dates and the
+    # "(date) Name:" prefixes that create_packets adds are NOT counted, so the
+    # number only depends on the dataset and stays the same for every architecture
+    total = 0
+    for key, value in conversation.items():
+        # real sessions are keys like "session_3" (their value is a list of turns);
+        # "session_3_date_time" is a string, so the regex skips it
+        if re.fullmatch(r"session_\d+", key):
+            for turn in value:
+                total += len(turn.get("text", ""))
+    return total
+
 def process_conversation(sample, encoder):
     # each conversation gets its own fresh memory
     wm = WorkingMemory()
@@ -296,7 +310,11 @@ def process_conversation(sample, encoder):
         print(f"  [{sample['sample_id']}] question {i}/{len(qa_pairs)}  "
               f"f1={questions[-1]['f1']:.2f}  {info['latency_sec']:.1f}s")
 
-    return {"sample_id": sample["sample_id"], "memory_organization": log, "questions": questions}
+    return {"sample_id": sample["sample_id"],
+            "memory_organization": log,
+            "questions": questions,
+            # characters of this conversation, summed up in summarize()
+            "characters": count_characters(sample["conversation"])}
 
 
 # ====================================================================
@@ -320,9 +338,19 @@ def summarize(records, total_seconds):
     def mean(items, key):
         return sum(x[key] for x in items) / len(items)
 
+    # total characters of ONLY the conversations that were actually processed
+    # (main() currently breaks after the first one, so this follows automatically)
+    total_chars = sum(r["characters"] for r in records)
+    total_tokens = memory_tokens + question_tokens
+
+    def per_10k(tokens):
+        # tokens per 10,000 characters of conversation
+        return tokens / total_chars * 10000
+
     return {
         "model": MODEL,
         "questions": len(questions),
+        "total_characters": total_chars,
         "total_seconds": total_seconds,            # overall time (memory building + answering)
         "avg_latency_sec": sum(latencies) / len(latencies),
         "max_latency_sec": max(latencies),
@@ -330,6 +358,7 @@ def summarize(records, total_seconds):
         "question_tokens": question_tokens,        # final prompt + llm response, all questions
         "total_tokens": memory_tokens + question_tokens,
         "avg_question_tokens": question_tokens / len(questions),
+        "memory_organization_tokens_per_10k_chars": per_10k(memory_tokens),
         "questions_over_budget": sum(1 for q in questions if q["over_budget_by"] > 0),
         "questions_still_over_budget": sum(1 for q in questions if q["still_over_budget"]),
         "questions_with_llm_error": sum(1 for q in questions if q["error"]),
