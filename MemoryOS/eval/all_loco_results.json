@@ -1,0 +1,2638 @@
+[
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Caroline go to the LGBTQ support group?",
+    "system_answer": "last week",
+    "original_answer": "7 May 2023",
+    "category": 2,
+    "evidence": [
+      "D1:3"
+    ],
+    "timestamp": "2026-11-14 04:39:12"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Melanie paint a sunrise?",
+    "system_answer": "15 July 2023",
+    "original_answer": 2022,
+    "category": 2,
+    "evidence": [
+      "D1:12"
+    ],
+    "timestamp": "2026-11-14 04:39:29"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What fields would Caroline be likely to pursue in her educaton?",
+    "system_answer": "Counseling, mental health, pottery, painting, education, poetry readings, mentorship programs",
+    "original_answer": "Psychology, counseling certification",
+    "category": 3,
+    "evidence": [
+      "D1:9",
+      "D1:11"
+    ],
+    "timestamp": "2026-11-14 04:39:53"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Caroline research?",
+    "system_answer": "Pottery workshop",
+    "original_answer": "Adoption agencies",
+    "category": 1,
+    "evidence": [
+      "D2:8"
+    ],
+    "timestamp": "2026-11-14 04:40:09"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What is Caroline's identity?",
+    "system_answer": "Transgender",
+    "original_answer": "Transgender woman",
+    "category": 1,
+    "evidence": [
+      "D1:5"
+    ],
+    "timestamp": "2026-11-14 04:40:27"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Melanie run a charity race?",
+    "system_answer": "15 July 2023",
+    "original_answer": "The sunday before 25 May 2023",
+    "category": 2,
+    "evidence": [
+      "D2:1"
+    ],
+    "timestamp": "2026-11-14 04:40:45"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When is Melanie planning on going camping?",
+    "system_answer": "15 July 2023",
+    "original_answer": "June 2023",
+    "category": 2,
+    "evidence": [
+      "D2:7"
+    ],
+    "timestamp": "2026-11-14 04:41:04"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What is Caroline's relationship status?",
+    "system_answer": "married",
+    "original_answer": "Single",
+    "category": 1,
+    "evidence": [
+      "D3:13",
+      "D2:14"
+    ],
+    "timestamp": "2026-11-14 04:41:19"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Caroline give a speech at a school?",
+    "system_answer": "8 May 2023",
+    "original_answer": "The week before 9 June 2023",
+    "category": 2,
+    "evidence": [
+      "D3:1"
+    ],
+    "timestamp": "2026-11-14 04:41:37"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Caroline meet up with her friends, family, and mentors?",
+    "system_answer": "last week",
+    "original_answer": "The week before 9 June 2023",
+    "category": 2,
+    "evidence": [
+      "D3:11"
+    ],
+    "timestamp": "2026-11-14 04:41:51"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How long has Caroline had her current group of friends for?",
+    "system_answer": "4 years",
+    "original_answer": "4 years",
+    "category": 2,
+    "evidence": [
+      "D3:13"
+    ],
+    "timestamp": "2026-11-14 04:42:30"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Where did Caroline move from 4 years ago?",
+    "system_answer": "Home country",
+    "original_answer": "Sweden",
+    "category": 1,
+    "evidence": [
+      "D3:13",
+      "D4:3"
+    ],
+    "timestamp": "2026-11-14 04:43:30"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How long ago was Caroline's 18th birthday?",
+    "system_answer": "8 years ago",
+    "original_answer": "10 years ago",
+    "category": 2,
+    "evidence": [
+      "D4:5"
+    ],
+    "timestamp": "2026-11-14 04:44:29"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What career path has Caroline decided to persue?",
+    "system_answer": "Counseling for trans people and supporting their mental health",
+    "original_answer": "counseling or mental health for Transgender people",
+    "category": 1,
+    "evidence": [
+      "D4:13",
+      "D1:11"
+    ],
+    "timestamp": "2026-11-14 04:44:58"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Would Caroline still want to pursue counseling as a career if she hadn't received support growing up?",
+    "system_answer": "last year",
+    "original_answer": "Likely no",
+    "category": 3,
+    "evidence": [
+      "D4:15",
+      "D3:5"
+    ],
+    "timestamp": "2026-11-14 04:45:26"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What activities does Melanie partake in?",
+    "system_answer": "Pottery, painting, mentoring a transgender teen, poetry readings",
+    "original_answer": "pottery, camping, painting, swimming",
+    "category": 1,
+    "evidence": [
+      "D5:4",
+      "D9:1",
+      "D1:12",
+      "D1:18"
+    ],
+    "timestamp": "2026-11-14 04:45:46"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Melanie sign up for a pottery class?",
+    "system_answer": "17 August 2023",
+    "original_answer": "2 July 2023",
+    "category": 2,
+    "evidence": [
+      "D5:4"
+    ],
+    "timestamp": "2026-11-14 04:46:04"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When is Caroline going to the transgender conference?",
+    "system_answer": "2 days ago",
+    "original_answer": "July 2023",
+    "category": 2,
+    "evidence": [
+      "D5:13"
+    ],
+    "timestamp": "2026-11-14 04:46:36"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Where has Melanie camped?",
+    "system_answer": "15 July 2023",
+    "original_answer": "beach, mountains, forest",
+    "category": 1,
+    "evidence": [
+      "D6:16",
+      "D4:6",
+      "D8:32"
+    ],
+    "timestamp": "2026-11-14 04:46:52"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What do Melanie's kids like?",
+    "system_answer": "last year",
+    "original_answer": "dinosaurs, nature",
+    "category": 1,
+    "evidence": [
+      "D6:6",
+      "D4:8"
+    ],
+    "timestamp": "2026-11-14 04:47:40"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Melanie go to the museum?",
+    "system_answer": "15 July 2023",
+    "original_answer": "5 July 2023",
+    "category": 2,
+    "evidence": [
+      "D6:4"
+    ],
+    "timestamp": "2026-11-14 04:48:25"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Caroline have a picnic?",
+    "system_answer": "last year",
+    "original_answer": "The week before 6 July 2023",
+    "category": 2,
+    "evidence": [
+      "D6:11"
+    ],
+    "timestamp": "2026-11-14 04:49:29"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Would Caroline likely have Dr. Seuss books on her bookshelf?",
+    "system_answer": "Like",
+    "original_answer": "Yes, since she collects classic children's books",
+    "category": 3,
+    "evidence": [
+      "D6:9"
+    ],
+    "timestamp": "2026-11-14 04:49:51"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What books has Melanie read?",
+    "system_answer": "Charlotte's Web",
+    "original_answer": "\"Nothing is Impossible\", \"Charlotte's Web\"",
+    "category": 1,
+    "evidence": [
+      "D7:8",
+      "D6:10"
+    ],
+    "timestamp": "2026-11-14 04:50:07"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What does Melanie do to destress?",
+    "system_answer": "Running",
+    "original_answer": "Running, pottery",
+    "category": 1,
+    "evidence": [
+      "D7:22",
+      "D5:4"
+    ],
+    "timestamp": "2026-11-14 04:50:24"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Caroline go to the LGBTQ conference?",
+    "system_answer": "15 July 2023",
+    "original_answer": "10 July 2023",
+    "category": 2,
+    "evidence": [
+      "D7:1"
+    ],
+    "timestamp": "2026-11-14 04:50:55"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Melanie read the book \"nothing is impossible\"?",
+    "system_answer": "None",
+    "original_answer": 2022,
+    "category": 2,
+    "evidence": [
+      "D7:8"
+    ],
+    "timestamp": "2026-11-14 04:51:14"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Would Caroline pursue writing as a career option?",
+    "system_answer": "career options like writing are like, exploring",
+    "original_answer": "LIkely no; though she likes reading, she wants to be a counselor",
+    "category": 3,
+    "evidence": [
+      "D7:5",
+      "D7:9"
+    ],
+    "timestamp": "2026-11-14 04:51:36"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Caroline go to the adoption meeting?",
+    "system_answer": "15 July 2023",
+    "original_answer": "The friday before 15 July 2023",
+    "category": 2,
+    "evidence": [
+      "D8:9"
+    ],
+    "timestamp": "2026-11-14 04:52:22"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Melanie go to the pottery workshop?",
+    "system_answer": "17 August 2023",
+    "original_answer": "The Friday before 15 July 2023",
+    "category": 2,
+    "evidence": [
+      "D8:2"
+    ],
+    "timestamp": "2026-11-14 04:53:06"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Would Melanie be considered a member of the LGBTQ community?",
+    "system_answer": "Connected LGBTQ Activists",
+    "original_answer": "Likely no, she does not refer to herself as part of it",
+    "category": 3,
+    "evidence": [],
+    "timestamp": "2026-11-14 04:54:15"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Melanie go camping in June?",
+    "system_answer": "June 2023",
+    "original_answer": "The week before 27 June 2023",
+    "category": 2,
+    "evidence": [
+      "D4:8"
+    ],
+    "timestamp": "2026-11-14 04:54:49"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What LGBTQ+ events has Caroline participated in?",
+    "system_answer": "LGBTQ+ conference two days ago, LGBTQ+ youth center volunteer, LGBTQ+ activist group last Tuesday, LGBTQ+ counseling workshop last Friday, Connected LGBTQ Activists group",
+    "original_answer": "Pride parade, school speech, support group",
+    "category": 1,
+    "evidence": [
+      "D5:1",
+      "D8:17",
+      "D3:1",
+      "D1:3"
+    ],
+    "timestamp": "2026-11-14 04:55:35"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Caroline go to a pride parade during the summer?",
+    "system_answer": "last year",
+    "original_answer": "The week before 3 July 2023",
+    "category": 2,
+    "evidence": [
+      "D5:1"
+    ],
+    "timestamp": "2026-11-14 04:56:00"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What events has Caroline participated in to help children?",
+    "system_answer": "Pride event, LGBTQ+ youth center volunteer, council meeting for adoption, mentorship program for LGBTQ youth",
+    "original_answer": "Mentoring program, school speech",
+    "category": 1,
+    "evidence": [
+      "D9:2",
+      "D3:3"
+    ],
+    "timestamp": "2026-11-14 04:56:17"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Melanie go camping in July?",
+    "system_answer": "3 July 2023",
+    "original_answer": "two weekends before 17 July 2023",
+    "category": 2,
+    "evidence": [
+      "D9:1"
+    ],
+    "timestamp": "2026-11-14 04:56:36"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Caroline join a mentorship program?",
+    "system_answer": "Last week",
+    "original_answer": "The weekend before 17 July 2023",
+    "category": 2,
+    "evidence": [
+      "D9:2"
+    ],
+    "timestamp": "2026-11-14 04:57:06"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Melanie paint recently?",
+    "system_answer": "recently painted a flower painting",
+    "original_answer": "sunset",
+    "category": 1,
+    "evidence": [
+      "D8:6; D9:17"
+    ],
+    "timestamp": "2026-11-14 04:58:08"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What activities has Melanie done with her family?",
+    "system_answer": "pottery class",
+    "original_answer": "Pottery, painting, camping, museum, swimming, hiking",
+    "category": 1,
+    "evidence": [
+      "D8:4",
+      "D8:6",
+      "D9:1",
+      "D6:4",
+      "D1:18",
+      "D3:14"
+    ],
+    "timestamp": "2026-11-14 04:58:57"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "In what ways is Caroline participating in the LGBTQ community?",
+    "system_answer": "Connected LGBTQ Activists group, LGBTQ+ youth mentorship program, LGBTQ+ counseling workshop, LGBTQ+ youth center volunteer",
+    "original_answer": "Joining activist group, going to pride parades, participating in an art show, mentoring program",
+    "category": 1,
+    "evidence": [
+      "D10:3",
+      "D5:1",
+      "D9:12",
+      "D9:2"
+    ],
+    "timestamp": "2026-11-14 05:00:02"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How many times has Melanie gone to the beach in 2023?",
+    "system_answer": "15 July 2023",
+    "original_answer": 2,
+    "category": 1,
+    "evidence": [
+      "D10:8",
+      "D6:16"
+    ],
+    "timestamp": "2026-11-14 05:00:22"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Caroline join a new activist group?",
+    "system_answer": "15 July 2023",
+    "original_answer": "The Tuesday before 20 July 2023",
+    "category": 2,
+    "evidence": [
+      "D10:3"
+    ],
+    "timestamp": "2026-11-14 05:00:49"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Would Melanie be more interested in going to a national park or a theme park?",
+    "system_answer": "national park",
+    "original_answer": "National park; she likes the outdoors",
+    "category": 3,
+    "evidence": [
+      "D10:12",
+      "D10:14"
+    ],
+    "timestamp": "2026-11-14 05:01:08"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What kind of art does Caroline make?",
+    "system_answer": "painting, pottery",
+    "original_answer": "abstract art",
+    "category": 1,
+    "evidence": [
+      "D11:12",
+      "D11:8",
+      "D9:14"
+    ],
+    "timestamp": "2026-11-14 05:01:32"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When is Melanie's daughter's birthday?",
+    "system_answer": "None",
+    "original_answer": "13 August",
+    "category": 2,
+    "evidence": [
+      "D11:1"
+    ],
+    "timestamp": "2026-11-14 05:01:50"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Caroline attend a pride parade in August?",
+    "system_answer": "15 July 2023",
+    "original_answer": "The Friday before 14 August 2023",
+    "category": 2,
+    "evidence": [
+      "D11:4"
+    ],
+    "timestamp": "2026-11-14 05:02:50"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Would Melanie be considered an ally to the transgender community?",
+    "system_answer": "Connected LGBTQ Activists",
+    "original_answer": "Yes, she is supportive",
+    "category": 3,
+    "evidence": [],
+    "timestamp": "2026-11-14 05:04:25"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Who supports Caroline when she has a negative experience?",
+    "system_answer": "Friends and family",
+    "original_answer": "Her mentors, family, and friends",
+    "category": 1,
+    "evidence": [
+      "D12:1",
+      "D3:11"
+    ],
+    "timestamp": "2026-11-14 05:05:01"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What types of pottery have Melanie and her kids made?",
+    "system_answer": "painting flowers",
+    "original_answer": "bowls, cup",
+    "category": 1,
+    "evidence": [
+      "D12:14",
+      "D8:4",
+      "D5:6"
+    ],
+    "timestamp": "2026-11-14 05:05:19"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Caroline and Melanie go to a pride fesetival together?",
+    "system_answer": "15 July 2023",
+    "original_answer": 2022,
+    "category": 2,
+    "evidence": [
+      "D12:15"
+    ],
+    "timestamp": "2026-11-14 05:05:42"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What would Caroline's political leaning likely be?",
+    "system_answer": "LGBTQ activism support",
+    "original_answer": "Liberal",
+    "category": 3,
+    "evidence": [
+      "D12:1"
+    ],
+    "timestamp": "2026-11-14 05:06:02"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What has Melanie painted?",
+    "system_answer": "pottery plate",
+    "original_answer": "Horse, sunset, sunrise",
+    "category": 1,
+    "evidence": [
+      "D13:8",
+      "D8:6",
+      "D1:12"
+    ],
+    "timestamp": "2026-11-14 05:06:26"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What are Melanie's pets' names?",
+    "system_answer": "Luna and Oliver",
+    "original_answer": "Oliver, Luna, Bailey",
+    "category": 1,
+    "evidence": [
+      "D13:4",
+      "D7:18"
+    ],
+    "timestamp": "2026-11-14 05:06:45"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Caroline apply to adoption agencies?",
+    "system_answer": "15 July 2023",
+    "original_answer": "The week of 23 August 2023",
+    "category": 2,
+    "evidence": [
+      "D13:1"
+    ],
+    "timestamp": "2026-11-14 05:08:00"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Caroline draw a self-portrait?",
+    "system_answer": "15 July 2023",
+    "original_answer": "The week before 23 August 2023",
+    "category": 2,
+    "evidence": [
+      "D13:11"
+    ],
+    "timestamp": "2026-11-14 05:09:00"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What subject have Caroline and Melanie both painted?",
+    "system_answer": "None",
+    "original_answer": "Sunsets",
+    "category": 1,
+    "evidence": [
+      "D14:5",
+      "D8:6"
+    ],
+    "timestamp": "2026-11-14 05:09:48"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What symbols are important to Caroline?",
+    "system_answer": "Transgender Stories, Support and Advocacy, LGBTQ+ Awareness, Counseling and Mental Health Support, Community and Support Groups, Personal Encouragement, Inspirational Themes, Family Motivations, Creative Activities, Friendship and Collaboration, Friends and Family Support, Tough Times and Lessons, Pets, Outdoor Activities, Family Events, LGBTQ Rights, Activism, Community Support, Personal Growth, Awareness of Progress, Art, Nature, Vivid Colors, Still Life, Family, Adoption, Outdoor Activities, Personal Growth, Love and Family, Patience, Optimism, Family, Supportive, Kindness and Empathy, Gratitude",
+    "original_answer": "Rainbow flag, transgender symbol",
+    "category": 1,
+    "evidence": [
+      "D14:15",
+      "D4:1"
+    ],
+    "timestamp": "2026-11-14 05:10:10"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Caroline encounter people on a hike and have a negative experience?",
+    "system_answer": "last year",
+    "original_answer": "The week before 25 August 2023",
+    "category": 2,
+    "evidence": [
+      "D14:1"
+    ],
+    "timestamp": "2026-11-14 05:10:41"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Melanie make a plate in pottery class?",
+    "system_answer": "15 July 2023",
+    "original_answer": "24 August 2023",
+    "category": 2,
+    "evidence": [
+      "D14:4"
+    ],
+    "timestamp": "2026-11-14 05:10:59"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Would Caroline be considered religious?",
+    "system_answer": "last year",
+    "original_answer": "Somewhat, but not extremely religious",
+    "category": 3,
+    "evidence": [
+      "D14:19",
+      "D12:1"
+    ],
+    "timestamp": "2026-11-14 05:11:27"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What instruments does Melanie play?",
+    "system_answer": "clarinet",
+    "original_answer": "clarinet and violin",
+    "category": 1,
+    "evidence": [
+      "D15:26",
+      "D2:5"
+    ],
+    "timestamp": "2026-11-14 05:11:45"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What musical artists/bands has Melanie seen?",
+    "system_answer": "Summer Sounds",
+    "original_answer": "Summer Sounds, Matt Patterson",
+    "category": 1,
+    "evidence": [
+      "D15:16",
+      "D11:3"
+    ],
+    "timestamp": "2026-11-14 05:12:18"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Melanie go to the park?",
+    "system_answer": "13 October 2023",
+    "original_answer": "27 August 2023",
+    "category": 2,
+    "evidence": [
+      "D15:2"
+    ],
+    "timestamp": "2026-11-14 05:12:59"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When is Caroline's youth center putting on a talent show?",
+    "system_answer": "next month",
+    "original_answer": "September 2023",
+    "category": 2,
+    "evidence": [
+      "D15:11"
+    ],
+    "timestamp": "2026-11-14 05:13:35"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Would Melanie likely enjoy the song \"The Four Seasons\" by Vivaldi?",
+    "system_answer": "answer: days",
+    "original_answer": "Yes; it's classical music",
+    "category": 3,
+    "evidence": [
+      "D15:28"
+    ],
+    "timestamp": "2026-11-14 05:14:24"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What are some changes Caroline has faced during her transition journey?",
+    "system_answer": "Transitioning, finding support from friends and family, attending adoption council meeting, facing tough times, learning self-acceptance, exploring nature, creating new memories.",
+    "original_answer": "Changes to her body, losing unsupportive friends",
+    "category": 1,
+    "evidence": [
+      "D16:15",
+      "D11:14"
+    ],
+    "timestamp": "2026-11-14 05:15:04"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What does Melanie do with her family on hikes?",
+    "system_answer": "supporting a transgender teen",
+    "original_answer": "Roast marshmallows, tell stories",
+    "category": 1,
+    "evidence": [
+      "D16:4",
+      "D10:12"
+    ],
+    "timestamp": "2026-11-14 05:15:20"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Caroline go biking with friends?",
+    "system_answer": "13 September 2023",
+    "original_answer": "The weekend before 13 September 2023",
+    "category": 2,
+    "evidence": [
+      "D16:1"
+    ],
+    "timestamp": "2026-11-14 05:15:47"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How long has Melanie been practicing art?",
+    "system_answer": "last year",
+    "original_answer": "Since 2016",
+    "category": 2,
+    "evidence": [
+      "D16:8"
+    ],
+    "timestamp": "2026-11-14 05:16:03"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What personality traits might Melanie say Caroline has?",
+    "system_answer": "Optimism years, Patient days, Supportive likes, Gratitude likes",
+    "original_answer": "Thoughtful, authentic, driven",
+    "category": 3,
+    "evidence": [
+      "D16:18",
+      "D13:16",
+      "D7:4"
+    ],
+    "timestamp": "2026-11-14 05:16:23"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What transgender-specific events has Caroline attended?",
+    "system_answer": "Pride event, LGBTQ+ youth center, LGBTQ+ counseling workshop, transgender poetry reading, new LGBTQ activist group meetings",
+    "original_answer": "Poetry reading, conference",
+    "category": 1,
+    "evidence": [
+      "D17:19",
+      "D15:13"
+    ],
+    "timestamp": "2026-11-14 05:17:31"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What book did Melanie read from Caroline's suggestion?",
+    "system_answer": "The Book of Joshua",
+    "original_answer": "\"Becoming Nicole\"",
+    "category": 1,
+    "evidence": [
+      "D7:11",
+      "D17:10"
+    ],
+    "timestamp": "2026-11-14 05:18:12"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Melanie's friend adopt a child?",
+    "system_answer": "last year",
+    "original_answer": 2022,
+    "category": 2,
+    "evidence": [
+      "D17:3"
+    ],
+    "timestamp": "2026-11-14 05:19:05"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Melanie get hurt?",
+    "system_answer": "15 July 2023",
+    "original_answer": "September 2023",
+    "category": 2,
+    "evidence": [
+      "D17:8"
+    ],
+    "timestamp": "2026-11-14 05:19:45"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Melanie's family go on a roadtrip?",
+    "system_answer": "15 July 2023",
+    "original_answer": "The weekend before 20 October 2023",
+    "category": 2,
+    "evidence": [
+      "D18:1"
+    ],
+    "timestamp": "2026-11-14 05:20:12"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How many children does Melanie have?",
+    "system_answer": "None",
+    "original_answer": 3,
+    "category": 1,
+    "evidence": [
+      "D18:1",
+      "D18:7"
+    ],
+    "timestamp": "2026-11-14 05:20:33"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Melanie go on a hike after the roadtrip?",
+    "system_answer": "last year",
+    "original_answer": "19 October 2023",
+    "category": 1,
+    "evidence": [
+      "D18:17"
+    ],
+    "timestamp": "2026-11-14 05:20:52"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Would Melanie go on another roadtrip soon?",
+    "system_answer": "last year",
+    "original_answer": "Likely no; since this one went badly",
+    "category": 3,
+    "evidence": [
+      "D18:3",
+      "D18:1"
+    ],
+    "timestamp": "2026-11-14 05:21:12"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What items has Melanie bought?",
+    "system_answer": "None",
+    "original_answer": "Figurines, shoes",
+    "category": 1,
+    "evidence": [
+      "D19:2",
+      "D7:18"
+    ],
+    "timestamp": "2026-11-14 05:21:30"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Caroline pass the adoption interview?",
+    "system_answer": "15 July 2023",
+    "original_answer": "The Friday before 22 October 2023",
+    "category": 2,
+    "evidence": [
+      "D19:1"
+    ],
+    "timestamp": "2026-11-14 05:22:31"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "When did Melanie buy the figurines?",
+    "system_answer": "15 July 2023",
+    "original_answer": "21 October 2023",
+    "category": 2,
+    "evidence": [
+      "D19:2"
+    ],
+    "timestamp": "2026-11-14 05:23:20"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Would Caroline want to move back to her home country soon?",
+    "system_answer": "last year",
+    "original_answer": "No; she's in the process of adopting children.",
+    "category": 3,
+    "evidence": [
+      "D19:1",
+      "D19:3"
+    ],
+    "timestamp": "2026-11-14 05:24:25"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did the charity race raise awareness for?",
+    "system_answer": "mental health",
+    "original_answer": "mental health",
+    "category": 4,
+    "evidence": [
+      "D2:2"
+    ],
+    "timestamp": "2026-11-14 05:25:03"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Melanie realize after the charity race?",
+    "system_answer": "mental health",
+    "original_answer": "self-care is important",
+    "category": 4,
+    "evidence": [
+      "D2:3"
+    ],
+    "timestamp": "2026-11-14 05:25:21"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How does Melanie prioritize self-care?",
+    "system_answer": "Mentoring program",
+    "original_answer": "by carving out some me-time each day for activities like running, reading, or playing the violin",
+    "category": 4,
+    "evidence": [
+      "D2:5"
+    ],
+    "timestamp": "2026-11-14 05:25:44"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What are Caroline's plans for the summer?",
+    "system_answer": "Mentoring program, beach trips, camping trips",
+    "original_answer": "researching adoption agencies",
+    "category": 4,
+    "evidence": [
+      "D2:8"
+    ],
+    "timestamp": "2026-11-14 05:26:10"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What type of individuals does the adoption agency Caroline is considering support?",
+    "system_answer": "LGBTQ+ folks",
+    "original_answer": "LGBTQ+ individuals",
+    "category": 4,
+    "evidence": [
+      "D2:12"
+    ],
+    "timestamp": "2026-11-14 05:26:47"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Why did Caroline choose the adoption agency?",
+    "system_answer": "Their inclusivity and support",
+    "original_answer": "because of their inclusivity and support for LGBTQ+ individuals",
+    "category": 4,
+    "evidence": [
+      "D2:12"
+    ],
+    "timestamp": "2026-11-14 05:27:48"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What is Caroline excited about in the adoption process?",
+    "system_answer": "Adoption council meeting, enthusiasm",
+    "original_answer": "creating a family for kids who need one",
+    "category": 4,
+    "evidence": [
+      "D2:14"
+    ],
+    "timestamp": "2026-11-14 05:29:01"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What does Melanie think about Caroline's decision to adopt?",
+    "system_answer": "supportive",
+    "original_answer": "she thinks Caroline is doing something amazing and will be an awesome mom",
+    "category": 4,
+    "evidence": [
+      "D2:15"
+    ],
+    "timestamp": "2026-11-14 05:29:54"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How long have Mel and her husband been married?",
+    "system_answer": "5 years",
+    "original_answer": "Mel and her husband have been married for 5 years.",
+    "category": 4,
+    "evidence": [
+      "D3:16"
+    ],
+    "timestamp": "2026-11-14 05:30:09"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What does Caroline's necklace symbolize?",
+    "system_answer": "love, faith, strength",
+    "original_answer": "love, faith, and strength",
+    "category": 4,
+    "evidence": [
+      "D4:3"
+    ],
+    "timestamp": "2026-11-14 05:30:29"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What country is Caroline's grandma from?",
+    "system_answer": "Sweden",
+    "original_answer": "Sweden",
+    "category": 4,
+    "evidence": [
+      "D4:3"
+    ],
+    "timestamp": "2026-11-14 05:30:56"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What was grandma's gift to Caroline?",
+    "system_answer": "It was a hand-painted bowl.",
+    "original_answer": "necklace",
+    "category": 4,
+    "evidence": [
+      "D4:3"
+    ],
+    "timestamp": "2026-11-14 05:31:23"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What is Melanie's hand-painted bowl a reminder of?",
+    "system_answer": "mending broken friendships",
+    "original_answer": "art and self-expression",
+    "category": 4,
+    "evidence": [
+      "D4:5"
+    ],
+    "timestamp": "2026-11-14 05:31:42"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Melanie and her family do while camping?",
+    "system_answer": "Exploring nature, roasting marshmallows, telling stories around the campfire, hiking, enjoying each other's company",
+    "original_answer": "explored nature, roasted marshmallows, and went on a hike",
+    "category": 4,
+    "evidence": [
+      "D4:8"
+    ],
+    "timestamp": "2026-11-14 05:32:27"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What kind of counseling and mental health services is Caroline interested in pursuing?",
+    "system_answer": "Mentoring program",
+    "original_answer": "working with trans people, helping them accept themselves and supporting their mental health",
+    "category": 4,
+    "evidence": [
+      "D4:13"
+    ],
+    "timestamp": "2026-11-14 05:33:51"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What workshop did Caroline attend recently?",
+    "system_answer": "LGBTQ+ counseling workshop",
+    "original_answer": "LGBTQ+ counseling workshop",
+    "category": 4,
+    "evidence": [
+      "D4:13"
+    ],
+    "timestamp": "2026-11-14 05:34:44"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What was discussed in the LGBTQ+ counseling workshop?",
+    "system_answer": "Passionate professionals, therapeutic methods, accepting space for trans people",
+    "original_answer": "therapeutic methods and how to best work with trans people",
+    "category": 4,
+    "evidence": [
+      "D4:13"
+    ],
+    "timestamp": "2026-11-14 05:35:24"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What motivated Caroline to pursue counseling?",
+    "system_answer": "Transitioning, finding support from friends, family, and people they look up to, attending a council meeting for adoption, seeing passionate professionals at the counseling workshop, joining a mentorship program for LGBTQ youth, mentoring a transgender teen, running for stress relief, seeing an inspiring event about transgender journeys, attending an LGBTQ+ counseling workshop.",
+    "original_answer": "her own journey and the support she received, and how counseling improved her life",
+    "category": 4,
+    "evidence": [
+      "D4:15"
+    ],
+    "timestamp": "2026-11-14 05:35:55"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What kind of place does Caroline want to create for people?",
+    "system_answer": "Safe and loving home",
+    "original_answer": "a safe and inviting place for people to grow",
+    "category": 4,
+    "evidence": [
+      "D4:15"
+    ],
+    "timestamp": "2026-11-14 05:36:11"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Did Melanie make the black and white bowl in the photo?",
+    "system_answer": "15 July 2023",
+    "original_answer": "Yes",
+    "category": 4,
+    "evidence": [
+      "D5:8"
+    ],
+    "timestamp": "2026-11-14 05:36:30"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What kind of books does Caroline have in her library?",
+    "system_answer": "kids' books",
+    "original_answer": "kids' books - classics, stories from different cultures, educational books",
+    "category": 4,
+    "evidence": [
+      "D6:9"
+    ],
+    "timestamp": "2026-11-14 05:36:46"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What was Melanie's favorite book from her childhood?",
+    "system_answer": "answer: None",
+    "original_answer": "\"Charlotte's Web\"",
+    "category": 4,
+    "evidence": [
+      "D6:10"
+    ],
+    "timestamp": "2026-11-14 05:37:10"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What book did Caroline recommend to Melanie?",
+    "system_answer": "The Transgender Journeys Mentoring Program",
+    "original_answer": "\"Becoming Nicole\"",
+    "category": 4,
+    "evidence": [
+      "D7:11"
+    ],
+    "timestamp": "2026-11-14 05:37:52"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Caroline take away from the book \"Becoming Nicole\"?",
+    "system_answer": "Inspiring and encouraging for students",
+    "original_answer": "Lessons on self-acceptance and finding support",
+    "category": 4,
+    "evidence": [
+      "D7:13"
+    ],
+    "timestamp": "2026-11-14 05:38:29"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What are the new shoes that Melanie got used for?",
+    "system_answer": "charity race for mental health",
+    "original_answer": "Running",
+    "category": 4,
+    "evidence": [
+      "D7:19"
+    ],
+    "timestamp": "2026-11-14 05:39:17"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What is Melanie's reason for getting into running?",
+    "system_answer": "Personal growth",
+    "original_answer": "To de-stress and clear her mind",
+    "category": 4,
+    "evidence": [
+      "D7:21"
+    ],
+    "timestamp": "2026-11-14 05:39:50"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What does Melanie say running has been great for?",
+    "system_answer": "mental health",
+    "original_answer": "Her mental health",
+    "category": 4,
+    "evidence": [
+      "D7:24"
+    ],
+    "timestamp": "2026-11-14 05:40:09"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Mel and her kids make during the pottery workshop?",
+    "system_answer": "last year",
+    "original_answer": "pots",
+    "category": 4,
+    "evidence": [
+      "D8:2"
+    ],
+    "timestamp": "2026-11-14 05:40:29"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What kind of pot did Mel and her kids make with clay?",
+    "system_answer": "pottery class",
+    "original_answer": "a cup with a dog face on it",
+    "category": 4,
+    "evidence": [
+      "D8:4"
+    ],
+    "timestamp": "2026-11-14 05:40:49"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What creative project do Mel and her kids do together besides pottery?",
+    "system_answer": "Painting flowers",
+    "original_answer": "painting",
+    "category": 4,
+    "evidence": [
+      "D8:5"
+    ],
+    "timestamp": "2026-11-14 05:41:09"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Mel and her kids paint in their latest project in July 2023?",
+    "system_answer": "nature-inspired flowers",
+    "original_answer": "a sunset with a palm tree",
+    "category": 4,
+    "evidence": [
+      "D8:6"
+    ],
+    "timestamp": "2026-11-14 05:41:36"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Caroline see at the council meeting for adoption?",
+    "system_answer": "Inspiring stories of children in need",
+    "original_answer": "many people wanting to create loving homes for children in need",
+    "category": 4,
+    "evidence": [
+      "D8:9"
+    ],
+    "timestamp": "2026-11-14 05:42:09"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What do sunflowers represent according to Caroline?",
+    "system_answer": "None",
+    "original_answer": "warmth and happiness",
+    "category": 4,
+    "evidence": [
+      "D8:11"
+    ],
+    "timestamp": "2026-11-14 05:42:48"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Why are flowers important to Melanie?",
+    "system_answer": "Flowers are important to Melanie because she appreciates the small things in life, often found in nature.",
+    "original_answer": "They remind her to appreciate the small moments and were a part of her wedding decor",
+    "category": 4,
+    "evidence": [
+      "D8:12"
+    ],
+    "timestamp": "2026-11-14 05:43:37"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What inspired Caroline's painting for the art show?",
+    "system_answer": "last year",
+    "original_answer": "visiting an LGBTQ center and wanting to capture unity and strength",
+    "category": 4,
+    "evidence": [
+      "D9:16"
+    ],
+    "timestamp": "2026-11-14 05:44:41"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How often does Melanie go to the beach with her kids?",
+    "system_answer": "once or twice a year",
+    "original_answer": "once or twice a year",
+    "category": 4,
+    "evidence": [
+      "D10:10"
+    ],
+    "timestamp": "2026-11-14 05:44:59"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Melanie and her family see during their camping trip last year?",
+    "system_answer": "last year",
+    "original_answer": "Perseid meteor shower",
+    "category": 4,
+    "evidence": [
+      "D10:14"
+    ],
+    "timestamp": "2026-11-14 05:45:28"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How did Melanie feel while watching the meteor shower?",
+    "system_answer": "last year",
+    "original_answer": "in awe of the universe",
+    "category": 4,
+    "evidence": [
+      "D10:18"
+    ],
+    "timestamp": "2026-11-14 05:45:47"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Whose birthday did Melanie celebrate recently?",
+    "system_answer": "last year",
+    "original_answer": "Melanie's daughter",
+    "category": 4,
+    "evidence": [
+      "D11:1"
+    ],
+    "timestamp": "2026-11-14 05:46:07"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Who performed at the concert at Melanie's daughter's birthday?",
+    "system_answer": "Matt Patterson",
+    "original_answer": "Matt Patterson",
+    "category": 4,
+    "evidence": [
+      "D11:3"
+    ],
+    "timestamp": "2026-11-14 05:46:25"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Why did Melanie choose to use colors and patterns in her pottery project?",
+    "system_answer": "imperfection in art",
+    "original_answer": "She wanted to catch the eye and make people smile.",
+    "category": 4,
+    "evidence": [
+      "D12:6"
+    ],
+    "timestamp": "2026-11-14 05:46:46"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What pet does Caroline have?",
+    "system_answer": "Luna and Oliver",
+    "original_answer": "guinea pig",
+    "category": 4,
+    "evidence": [
+      "D13:3"
+    ],
+    "timestamp": "2026-11-14 05:47:07"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What pets does Melanie have?",
+    "system_answer": "Luna and Oliver",
+    "original_answer": "Two cats and a dog",
+    "category": 4,
+    "evidence": [
+      "D13:4"
+    ],
+    "timestamp": "2026-11-14 05:48:00"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Where did Oliver hide his bone once?",
+    "system_answer": "patio",
+    "original_answer": "In Melanie's slipper",
+    "category": 4,
+    "evidence": [
+      "D13:6"
+    ],
+    "timestamp": "2026-11-14 05:48:36"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What activity did Caroline used to do with her dad?",
+    "system_answer": "pottery",
+    "original_answer": "Horseback riding",
+    "category": 4,
+    "evidence": [
+      "D13:7"
+    ],
+    "timestamp": "2026-11-14 05:49:46"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Caroline make for a local church?",
+    "system_answer": "17 August 2023",
+    "original_answer": "a stained glass window",
+    "category": 4,
+    "evidence": [
+      "D14:17"
+    ],
+    "timestamp": "2026-11-14 05:50:05"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Caroline find in her neighborhood during her walk?",
+    "system_answer": "None",
+    "original_answer": "a rainbow sidewalk",
+    "category": 4,
+    "evidence": [
+      "D14:23"
+    ],
+    "timestamp": "2026-11-14 05:50:38"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Which song motivates Caroline to be courageous?",
+    "system_answer": "Sara Bareilles' \"Brave\"",
+    "original_answer": "Brave by Sara Bareilles",
+    "category": 4,
+    "evidence": [
+      "D15:23"
+    ],
+    "timestamp": "2026-11-14 05:50:57"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Which  classical musicians does Melanie enjoy listening to?",
+    "system_answer": "answer: classical musicians Mozart and Bach",
+    "original_answer": "Bach and Mozart",
+    "category": 4,
+    "evidence": [
+      "D15:28"
+    ],
+    "timestamp": "2026-11-14 05:51:19"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Who is Melanie a fan of in terms of modern music?",
+    "system_answer": "Ed Sheeran",
+    "original_answer": "Ed Sheeran",
+    "category": 4,
+    "evidence": [
+      "D15:28"
+    ],
+    "timestamp": "2026-11-14 05:51:41"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How long has Melanie been creating art?",
+    "system_answer": "school speech",
+    "original_answer": "7 years",
+    "category": 4,
+    "evidence": [
+      "D16:7"
+    ],
+    "timestamp": "2026-11-14 05:51:58"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What precautionary sign did Melanie see at the café?",
+    "system_answer": "15 July 2023",
+    "original_answer": "A sign stating that someone is not being able to leave",
+    "category": 4,
+    "evidence": [
+      "D16:16"
+    ],
+    "timestamp": "2026-11-14 05:52:21"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What advice does Caroline give for getting started with adoption?",
+    "system_answer": "Mentoring program",
+    "original_answer": "Do research, find an adoption agency or lawyer, gather necessary documents, and prepare emotionally.",
+    "category": 4,
+    "evidence": [
+      "D17:7"
+    ],
+    "timestamp": "2026-11-14 05:53:52"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What setback did Melanie face in October 2023?",
+    "system_answer": "13 October 2023",
+    "original_answer": "She got hurt and had to take a break from pottery.",
+    "category": 4,
+    "evidence": [
+      "D17:8"
+    ],
+    "timestamp": "2026-11-14 05:54:41"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What does Melanie do to keep herself busy during her pottery break?",
+    "system_answer": "pottery break",
+    "original_answer": "Read a book and paint.",
+    "category": 4,
+    "evidence": [
+      "D17:10"
+    ],
+    "timestamp": "2026-11-14 05:54:59"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What painting did Melanie show to Caroline on October 13, 2023?",
+    "system_answer": "Yeah, Here's one I did last year! It's inspired by the sunsets. The colors make me feel calm.",
+    "original_answer": "A painting inspired by sunsets with a pink sky.",
+    "category": 4,
+    "evidence": [
+      "D17:12"
+    ],
+    "timestamp": "2026-11-14 05:55:24"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What kind of painting did Caroline share with Melanie on October 13, 2023?",
+    "system_answer": "Embracing Identity",
+    "original_answer": "An abstract painting with blue streaks on a wall.",
+    "category": 4,
+    "evidence": [
+      "D17:14"
+    ],
+    "timestamp": "2026-11-14 05:55:48"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What was the poetry reading that Caroline attended about?",
+    "system_answer": "Transgender journeys",
+    "original_answer": "It was a transgender poetry reading where transgender people shared their stories.",
+    "category": 4,
+    "evidence": [
+      "D17:18"
+    ],
+    "timestamp": "2026-11-14 05:56:19"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did the posters at the poetry reading say?",
+    "system_answer": "last year",
+    "original_answer": "\"Trans Lives Matter\"",
+    "category": 4,
+    "evidence": [
+      "D17:19"
+    ],
+    "timestamp": "2026-11-14 05:56:41"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What does Caroline's drawing symbolize for her?",
+    "system_answer": "self-acceptance and love",
+    "original_answer": "Freedom and being true to herself.",
+    "category": 4,
+    "evidence": [
+      "D17:23"
+    ],
+    "timestamp": "2026-11-14 05:57:22"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How do Melanie and Caroline describe their journey through life together?",
+    "system_answer": "Mentoring program",
+    "original_answer": "An ongoing adventure of learning and growing.",
+    "category": 4,
+    "evidence": [
+      "D17:25"
+    ],
+    "timestamp": "2026-11-14 05:58:10"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What happened to Melanie's son on their road trip?",
+    "system_answer": "The accident on their road trip.",
+    "original_answer": "He got into an accident",
+    "category": 4,
+    "evidence": [
+      "D18:1"
+    ],
+    "timestamp": "2026-11-14 05:58:54"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How did Melanie's son handle the accident?",
+    "system_answer": "tough but reassured",
+    "original_answer": "He was scared but reassured by his family",
+    "category": 4,
+    "evidence": [
+      "D18:6",
+      "D18:7"
+    ],
+    "timestamp": "2026-11-14 05:59:38"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How did Melanie feel about her family after the accident?",
+    "system_answer": "Last year",
+    "original_answer": "They are important and mean the world to her",
+    "category": 4,
+    "evidence": [
+      "D18:5"
+    ],
+    "timestamp": "2026-11-14 05:59:58"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How did Melanie's children handle the accident?",
+    "system_answer": "They were scared but reassured.",
+    "original_answer": "They were scared but resilient",
+    "category": 4,
+    "evidence": [
+      "D18:7"
+    ],
+    "timestamp": "2026-11-14 06:00:15"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How did Melanie feel after the accident?",
+    "system_answer": "days",
+    "original_answer": "Grateful and thankful for her family",
+    "category": 4,
+    "evidence": [
+      "D18:5"
+    ],
+    "timestamp": "2026-11-14 06:00:33"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What was Melanie's reaction to her children enjoying the Grand Canyon?",
+    "system_answer": "last year",
+    "original_answer": "She was happy and thankful",
+    "category": 4,
+    "evidence": [
+      "D18:5"
+    ],
+    "timestamp": "2026-11-14 06:00:54"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What do Melanie's family give her?",
+    "system_answer": "support and love",
+    "original_answer": "Strength and motivation",
+    "category": 4,
+    "evidence": [
+      "D18:9"
+    ],
+    "timestamp": "2026-11-14 06:01:11"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How did Melanie feel about her family supporting her?",
+    "system_answer": "last year",
+    "original_answer": "She appreciated them a lot",
+    "category": 4,
+    "evidence": [
+      "D18:13"
+    ],
+    "timestamp": "2026-11-14 06:01:35"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Melanie do after the road trip to relax?",
+    "system_answer": "painting",
+    "original_answer": "Went on a nature walk or hike",
+    "category": 4,
+    "evidence": [
+      "D18:17"
+    ],
+    "timestamp": "2026-11-14 06:01:56"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Caroline realize after her charity race?",
+    "system_answer": "mental health",
+    "original_answer": "self-care is important",
+    "category": 5,
+    "evidence": [
+      "D2:3"
+    ],
+    "timestamp": "2026-11-14 06:02:40"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What are Melanie's plans for the summer with respect to adoption?",
+    "system_answer": "Mentoring program",
+    "original_answer": "researching adoption agencies",
+    "category": 5,
+    "evidence": [
+      "D2:8"
+    ],
+    "timestamp": "2026-11-14 06:04:01"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What type of individuals does the adoption agency Melanie is considering support?",
+    "system_answer": "LGBTQ+ community",
+    "original_answer": "LGBTQ+ individuals",
+    "category": 5,
+    "evidence": [
+      "D2:12"
+    ],
+    "timestamp": "2026-11-14 06:05:01"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Why did Melanie choose the adoption agency?",
+    "system_answer": "Mentoring program",
+    "original_answer": "because of their inclusivity and support for LGBTQ+ individuals",
+    "category": 5,
+    "evidence": [
+      "D2:12"
+    ],
+    "timestamp": "2026-11-14 06:05:30"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What is Melanie excited about in her adoption process?",
+    "system_answer": "Researching adoption agencies",
+    "original_answer": "creating a family for kids who need one",
+    "category": 5,
+    "evidence": [
+      "D2:14"
+    ],
+    "timestamp": "2026-11-14 06:06:00"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What does Melanie's necklace symbolize?",
+    "system_answer": "love, faith, strength",
+    "original_answer": "love, faith, and strength",
+    "category": 5,
+    "evidence": [
+      "D4:3"
+    ],
+    "timestamp": "2026-11-14 06:06:19"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What country is Melanie's grandma from?",
+    "system_answer": "Sweden",
+    "original_answer": "Sweden",
+    "category": 5,
+    "evidence": [
+      "D4:3"
+    ],
+    "timestamp": "2026-11-14 06:06:48"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What was grandma's gift to Melanie?",
+    "system_answer": "mental health",
+    "original_answer": "necklace",
+    "category": 5,
+    "evidence": [
+      "D4:3"
+    ],
+    "timestamp": "2026-11-14 06:07:23"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What was grandpa's gift to Caroline?",
+    "system_answer": "A wooden doll",
+    "original_answer": "necklace",
+    "category": 5,
+    "evidence": [
+      "D4:3"
+    ],
+    "timestamp": "2026-11-14 06:08:27"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What is Caroline's hand-painted bowl a reminder of?",
+    "system_answer": "18th birthday",
+    "original_answer": "art and self-expression",
+    "category": 5,
+    "evidence": [
+      "D4:5"
+    ],
+    "timestamp": "2026-11-14 06:09:27"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Caroline and her family do while camping?",
+    "system_answer": "Last year",
+    "original_answer": "explored nature, roasted marshmallows, and went on a hike",
+    "category": 5,
+    "evidence": [
+      "D4:8"
+    ],
+    "timestamp": "2026-11-14 06:09:58"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What kind of counseling and mental health services is Melanie interested in pursuing?",
+    "system_answer": "Counseling for trans people, support groups, workshops",
+    "original_answer": "working with trans people, helping them accept themselves and supporting their mental health",
+    "category": 5,
+    "evidence": [
+      "D4:13"
+    ],
+    "timestamp": "2026-11-14 06:10:25"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What kind of counseling workshop did Melanie attend recently?",
+    "system_answer": "LGBTQ+ counseling workshop last Friday",
+    "original_answer": "LGBTQ+ counseling workshop",
+    "category": 5,
+    "evidence": [
+      "D4:13"
+    ],
+    "timestamp": "2026-11-14 06:10:44"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What motivated Melanie to pursue counseling?",
+    "system_answer": "Supporting the LGBTQ+ community, attending an LGBTQ+ counseling workshop last Friday, joining a mentorship program for LGBTQ youth last week, finding it rewarding and fulfilling.",
+    "original_answer": "her own journey and the support she received, and how counseling improved her life",
+    "category": 5,
+    "evidence": [
+      "D4:15"
+    ],
+    "timestamp": "2026-11-14 06:11:10"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What kind of place does Melanie want to create for people?",
+    "system_answer": "a mentoring program for trans people",
+    "original_answer": "a safe and inviting place for people to grow",
+    "category": 5,
+    "evidence": [
+      "D4:15"
+    ],
+    "timestamp": "2026-11-14 06:11:26"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Did Caroline make the black and white bowl in the photo?",
+    "system_answer": "school speech",
+    "original_answer": "No",
+    "category": 5,
+    "evidence": [
+      "D5:8"
+    ],
+    "timestamp": "2026-11-14 06:11:44"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What are the new shoes that Caroline got used for?",
+    "system_answer": "None",
+    "original_answer": "Running",
+    "category": 5,
+    "evidence": [
+      "D7:19"
+    ],
+    "timestamp": "2026-11-14 06:12:47"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What is Caroline's reason for getting into running?",
+    "system_answer": "Personal growth and positive moments in life",
+    "original_answer": "To de-stress and clear her mind",
+    "category": 5,
+    "evidence": [
+      "D7:21"
+    ],
+    "timestamp": "2026-11-14 06:13:36"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What does Caroline say running has been great for?",
+    "system_answer": "mental health",
+    "original_answer": "Her mental health",
+    "category": 5,
+    "evidence": [
+      "D7:24"
+    ],
+    "timestamp": "2026-11-14 06:14:28"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Melanie see at the council meeting for adoption?",
+    "system_answer": "attending a council meeting for adoption and found it inspiring and emotional",
+    "original_answer": "many people wanting to create loving homes for children in need",
+    "category": 5,
+    "evidence": [
+      "D8:9"
+    ],
+    "timestamp": "2026-11-14 06:15:05"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What inspired Melanie's painting for the art show?",
+    "system_answer": "painting landscape and still life recently",
+    "original_answer": "visiting an LGBTQ center and wanting to capture unity and strength",
+    "category": 5,
+    "evidence": [
+      "D9:16"
+    ],
+    "timestamp": "2026-11-14 06:15:29"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What inspired Caroline's sculpture for the art show?",
+    "system_answer": "None",
+    "original_answer": "visiting an LGBTQ center and wanting to capture unity and strength",
+    "category": 5,
+    "evidence": [
+      "D9:16"
+    ],
+    "timestamp": "2026-11-14 06:15:55"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How often does Caroline go to the beach with her kids?",
+    "system_answer": "last year",
+    "original_answer": "once or twice a year",
+    "category": 5,
+    "evidence": [
+      "D10:10"
+    ],
+    "timestamp": "2026-11-14 06:16:22"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Caroline and her family see during their camping trip last year?",
+    "system_answer": "Perseid meteor shower",
+    "original_answer": "Perseid meteor shower",
+    "category": 5,
+    "evidence": [
+      "D10:14"
+    ],
+    "timestamp": "2026-11-14 06:16:47"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How did Caroline feel while watching the meteor shower?",
+    "system_answer": "For Caroline, watching the meteor shower was an inspiring experience.",
+    "original_answer": "in awe of the universe",
+    "category": 5,
+    "evidence": [
+      "D10:18"
+    ],
+    "timestamp": "2026-11-14 06:18:03"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Why did Caroline choose to use colors and patterns in her pottery project?",
+    "system_answer": "painting flowers, appreciating nature, and drawing flowers.",
+    "original_answer": "She wanted to catch the eye and make people smile.",
+    "category": 5,
+    "evidence": [
+      "D12:6"
+    ],
+    "timestamp": "2026-11-14 06:18:52"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Is Oscar Melanie's pet?",
+    "system_answer": "Oscar",
+    "original_answer": "No",
+    "category": 5,
+    "evidence": [
+      "D13:3"
+    ],
+    "timestamp": "2026-11-14 06:19:42"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Where did Oscar hide his bone once?",
+    "system_answer": "mental health",
+    "original_answer": "In Melanie's slipper",
+    "category": 5,
+    "evidence": [
+      "D13:6"
+    ],
+    "timestamp": "2026-11-14 06:20:02"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What activity did Melanie used to do with her dad?",
+    "system_answer": "Horseback riding",
+    "original_answer": "Horseback riding",
+    "category": 5,
+    "evidence": [
+      "D13:7"
+    ],
+    "timestamp": "2026-11-14 06:20:20"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Melanie make for a local church?",
+    "system_answer": "The charity race raised awareness for mental health.",
+    "original_answer": "a stained glass window",
+    "category": 5,
+    "evidence": [
+      "D14:17"
+    ],
+    "timestamp": "2026-11-14 06:20:38"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Melanie find in her neighborhood during her walk?",
+    "system_answer": "15 July 2023",
+    "original_answer": "a rainbow sidewalk",
+    "category": 5,
+    "evidence": [
+      "D14:23"
+    ],
+    "timestamp": "2026-11-14 06:20:57"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Which song motivates Melanie to be courageous?",
+    "system_answer": "music's inspiration",
+    "original_answer": "Brave by Sara Bareilles",
+    "category": 5,
+    "evidence": [
+      "D15:23"
+    ],
+    "timestamp": "2026-11-14 06:21:17"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What type of instrument does Caroline play?",
+    "system_answer": "Guitar",
+    "original_answer": "clarinet and violin",
+    "category": 5,
+    "evidence": [
+      "D15:26"
+    ],
+    "timestamp": "2026-11-14 06:21:35"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Which classical musicians does Caroline enjoy listening to?",
+    "system_answer": "Bach, Mozart, Ed Sheeran",
+    "original_answer": "Bach and Mozart",
+    "category": 5,
+    "evidence": [
+      "D15:28"
+    ],
+    "timestamp": "2026-11-14 06:21:53"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "Who is Caroline a fan of in terms of modern music?",
+    "system_answer": "Ed Sheeran",
+    "original_answer": "Ed Sheeran",
+    "category": 5,
+    "evidence": [
+      "D15:28"
+    ],
+    "timestamp": "2026-11-14 06:22:29"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What precautionary sign did Caroline see at the café?",
+    "system_answer": "a precautionary sign",
+    "original_answer": "A sign stating that someone is not being able to leave",
+    "category": 5,
+    "evidence": [
+      "D16:16"
+    ],
+    "timestamp": "2026-11-14 06:23:07"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What setback did Caroline face recently?",
+    "system_answer": "Pottery workshop setback 2 years ago",
+    "original_answer": "She got hurt and had to take a break from pottery.",
+    "category": 5,
+    "evidence": [
+      "D17:8"
+    ],
+    "timestamp": "2026-11-14 06:24:05"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What does Caroline do to keep herself busy during her pottery break?",
+    "system_answer": "pottery break",
+    "original_answer": "Read a book and paint.",
+    "category": 5,
+    "evidence": [
+      "D17:10"
+    ],
+    "timestamp": "2026-11-14 06:24:50"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What was the poetry reading that Melanie attended about?",
+    "system_answer": "Mentoring program",
+    "original_answer": "It was a transgender poetry reading where transgender people shared their stories.",
+    "category": 5,
+    "evidence": [
+      "D17:18"
+    ],
+    "timestamp": "2026-11-14 06:25:08"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What happened to Caroline's son on their road trip?",
+    "system_answer": "An accident",
+    "original_answer": "He got into an accident",
+    "category": 5,
+    "evidence": [
+      "D18:1"
+    ],
+    "timestamp": "2026-11-14 06:25:35"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How did Caroline's son handle the accident?",
+    "system_answer": "Forced recall: Caroline's son handled the accident by being scared but reassured.",
+    "original_answer": "He was scared but reassured by his family",
+    "category": 5,
+    "evidence": [
+      "D18:6",
+      "D18:7"
+    ],
+    "timestamp": "2026-11-14 06:25:59"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How did Caroline feel about her family after the accident?",
+    "system_answer": "15 July 2023",
+    "original_answer": "They are important and mean the world to her",
+    "category": 5,
+    "evidence": [
+      "D18:5"
+    ],
+    "timestamp": "2026-11-14 06:26:39"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How did Caroline's children handle the accident?",
+    "system_answer": "tough but reassured",
+    "original_answer": "They were scared but resilient",
+    "category": 5,
+    "evidence": [
+      "D18:7"
+    ],
+    "timestamp": "2026-11-14 06:26:54"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "How did Caroline feel after the accident?",
+    "system_answer": "15 July 2023",
+    "original_answer": "Grateful and thankful for her family",
+    "category": 5,
+    "evidence": [
+      "D18:5"
+    ],
+    "timestamp": "2026-11-14 06:28:09"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What was Caroline's reaction to her children enjoying the Grand Canyon?",
+    "system_answer": "15 July 2023",
+    "original_answer": "She was happy and thankful",
+    "category": 5,
+    "evidence": [
+      "D18:5"
+    ],
+    "timestamp": "2026-11-14 06:29:37"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What did Caroline do after the road trip to relax?",
+    "system_answer": "nature trips, camping trips",
+    "original_answer": "Went on a nature walk or hike",
+    "category": 5,
+    "evidence": [
+      "D18:17"
+    ],
+    "timestamp": "2026-11-14 06:30:06"
+  },
+  {
+    "sample_id": "conv-26",
+    "speaker_a": "Caroline",
+    "speaker_b": "Melanie",
+    "question": "What does Caroline love most about camping with her family?",
+    "system_answer": "Last year",
+    "original_answer": "Being present and bonding with her family",
+    "category": 5,
+    "evidence": [
+      "D18:21"
+    ],
+    "timestamp": "2026-11-14 06:30:33"
+  }
+]
